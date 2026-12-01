@@ -15,7 +15,7 @@ using namespace std;
 // using namespace std;
 
 // int main()
-{
+// {
     // int marks1,marks2,marks3;
     // int totalMarks = 300, obtainedMarks;
     // double percentage;
@@ -1472,12 +1472,13 @@ using namespace std;
 //     return 0;
 // }
 
-int square(int n){
-   return n * n;
-}
- int main(){
-    
-    int x = square(6);
-        cout << x;
-        return 0;
+// int square(int n) {
+//     int sqr = n * n;
+//     return sqr;
+// }
+
+void showSum(int a, int b)
+ {    cout << "Sum = " << a + b;}
+int main() {
+    showSum(10, 20);
 }
