@@ -1,5 +1,5 @@
-// #include <iostream>
-// using namespace std;
+#include <iostream>
+using namespace std;
 
 // int main(){
 //     string name = "Muhammad Bilal";
@@ -11,10 +11,10 @@
 //     return 0;
 // }
 
-#include <iostream>
-using namespace std;
+// #include <iostream>
+// using namespace std;
 
-int main()
+// int main()
 {
     // int marks1,marks2,marks3;
     // int totalMarks = 300, obtainedMarks;
@@ -1460,14 +1460,24 @@ int main()
     // cout << "\nStudents Passed: " << passed;
 
 
-int mark;
-    do {
-        cout << "Enter a mark (0-100): ";
-        cin >> mark;
-    } while (mark < 0 || mark > 100);
-    cout << "Accepted: " << mark << '\n';
-    cout << "Accepted: " << mark << '\n';
+// int mark;
+//     do {
+//         cout << "Enter a mark (0-100): ";
+//         cin >> mark;
+//     } while (mark < 0 || mark > 100);
+//     cout << "Accepted: " << mark << '\n';
+//     cout << "Accepted: " << mark << '\n';
     
 
-    return 0;
+//     return 0;
+// }
+
+int square(int n){
+   return n * n;
+}
+ int main(){
+    
+    int x = square(6);
+        cout << x;
+        return 0;
 }
