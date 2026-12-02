@@ -1483,9 +1483,7 @@ using namespace std;
 //     showSum(10, 20);
 // }
 
-double billCalculation(double price,int qty){
-    return price*qty;
-}
+double billCalculation(double,int);
 int main(){
     double price;
     int qty;
@@ -1494,4 +1492,7 @@ int main(){
     double Bill = billCalculation(price,qty);
     cout << Bill;
     return 0;
+}
+double billCalculation(double price,int qty){
+    return price * qty;
 }
