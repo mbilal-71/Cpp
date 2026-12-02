@@ -1495,24 +1495,62 @@ using namespace std;
 // }
 // double billCalculation(double price,int qty){
 //     return price * qty;
+// // }
+
+// bool isEven(int num){
+//     if(num%2==0){
+//        return true;
+//     }else{
+//         return false;
+//     }
+// }
+// int main(){
+//     int Number;
+//     cout << "Enter a number: ";
+//     cin >> Number;
+//     int Num = isEven(10);
+//     if(Num==true){
+//         cout << "Number is even";
+//     }else{
+//         cout << "Number is odd";
+//     }
+//     return 0;
 // }
 
-bool isEven(int num){
-    if(num%2==0){
-       return true;
-    }else{
-        return false;
-    }
+bool isEven(int n) {
+if (n % 2 == 0) {
+return true;
 }
-int main(){
-    int Number;
-    cout << "Enter a number: ";
-    cin >> Number;
-    int Num = isEven(10);
-    if(Num==true){
-        cout << "Number is even";
-    }else{
-        cout << "Number is odd";
-    }
-    return 0;
+else {
+return false;
+}
+}
+
+int main() {
+int num1 = 10;
+int num2 = 7;
+int num3 = 24;
+
+if (isEven(num1)) {
+    cout << num1 << " is even" << endl;
+}
+else {
+    cout << num1 << " is odd" << endl;
+}
+
+if (isEven(num2)) {
+    cout << num2 << " is even" << endl;
+}
+else {
+    cout << num2 << " is odd" << endl;
+}
+
+if (isEven(num3)) {
+    cout << num3 << " is even" << endl;
+}
+else {  
+    cout << num3 << " is odd" << endl;
+}
+
+return 0;
 }
