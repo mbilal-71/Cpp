@@ -1477,8 +1477,21 @@ using namespace std;
 //     return sqr;
 // }
 
-void showSum(int a, int b)
- {    cout << "Sum = " << a + b;}
-int main() {
-    showSum(10, 20);
+// void showSum(int a, int b)
+//  {    cout << "Sum = " << a + b;}
+// int main() {
+//     showSum(10, 20);
+// }
+
+double billCalculation(double price,int qty){
+    return price*qty;
+}
+int main(){
+    double price;
+    int qty;
+    cout << "Enter price of product and Quantity: ";
+    cin >> price >> qty;
+    double Bill = billCalculation(price,qty);
+    cout << Bill;
+    return 0;
 }
