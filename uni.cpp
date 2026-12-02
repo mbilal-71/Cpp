@@ -1483,16 +1483,36 @@ using namespace std;
 //     showSum(10, 20);
 // }
 
-double billCalculation(double,int);
-int main(){
-    double price;
-    int qty;
-    cout << "Enter price of product and Quantity: ";
-    cin >> price >> qty;
-    double Bill = billCalculation(price,qty);
-    cout << Bill;
-    return 0;
+// double billCalculation(double,int);
+// int main(){
+//     double price;
+//     int qty;
+//     cout << "Enter price of product and Quantity: ";
+//     cin >> price >> qty;
+//     double Bill = billCalculation(price,qty);
+//     cout << Bill;
+//     return 0;
+// }
+// double billCalculation(double price,int qty){
+//     return price * qty;
+// }
+
+bool isEven(int num){
+    if(num%2==0){
+       return true;
+    }else{
+        return false;
+    }
 }
-double billCalculation(double price,int qty){
-    return price * qty;
+int main(){
+    int Number;
+    cout << "Enter a number: ";
+    cin >> Number;
+    int Num = isEven(10);
+    if(Num==true){
+        cout << "Number is even";
+    }else{
+        cout << "Number is odd";
+    }
+    return 0;
 }
