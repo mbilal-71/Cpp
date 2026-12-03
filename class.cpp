@@ -18,8 +18,8 @@ using namespace std;
 
 // 2.[INPUT / OUTPUT]:
 
-int main()
-{
+// int main()
+// {
 //    int num1, num2;
 
 //    cout << "Enter the value of num1: \n"; // << insertion operator
@@ -240,7 +240,7 @@ Jab inner loop terminate hoga, to outer loop ki body mein inner loop ke baad wal
 Phir outer loop ki updation hogi aur uski condition dobara check hogi.
 Ye process tab tak repeat hoga jab tak outer loop ki condition false nahi ho jati.*/
 
-int i, j;
+// int i, j;
 
 // for (i = 1; i <= 5; i++)
 // {
@@ -463,8 +463,8 @@ int i, j;
 // (p + i)     =        p        + (i * size of data type)
 //  32 + i     =        32       + (1 * 4) => 36
 
-    return 0;
-}
+//     return 0;
+// }
 
 // 16. [Structure, Union and Enums]:
 
@@ -526,8 +526,12 @@ int i, j;
 
 // 18. [Function Prototype]:
 
-// int sum(int a, int b);
-// void g(void);
+// int sum(int a, int b){
+//     return a+b;
+// };
+// void g(void){
+//     cout << "Hello World";
+// }
 // // int sum(int , int);   // Acceptable
 // // int sum(int a,b); // Not acceptable
 // int main()
@@ -609,11 +613,11 @@ int i, j;
 // int main(){
     
 // int a=4, b=5;
-//     cout << "The value of a before swap is: " << a << endl;
-//     cout << "The value of b before swap is: " << b << endl;
+//     cout << "The value of a before swap is: " << a;
+//     cout << "\nThe value of b before swap is: " << b;
 //     swapReferenceVar(a,b) = 543;
-//     cout << "The value of a after swap is: " << a << endl;
-//     cout << "The value of b after swap is: " << b << endl;
+//     cout << "\nThe value of a after swap is: " << a;
+//     cout << "\nThe value of b after swap is: " << b; 
 
 //     return 0;
 // }
@@ -679,6 +683,24 @@ int i, j;
 //     return n * factorial(n-1);
 // }
 
+// int factorial(int n){
+//     if(n <= 1){
+//         return 1;
+//     }
+
+//     return n * factorial(n-1);
+// }
+
+// int main(){
+//     int num;
+
+//     cout << "Enter a number: ";
+//     cin >> num;
+
+//     cout << "Factorial = " << factorial(num);
+
+//     return 0;
+// }
 
 // int main(){
     

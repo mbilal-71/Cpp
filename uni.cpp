@@ -1550,7 +1550,9 @@ if (isEven(num3)) {
 }
 else {  
     cout << num3 << " is odd" << endl;
+    cout << num3 << " is odd" << endl;
 }
 
 return 0;
+
 }
