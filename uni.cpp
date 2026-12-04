@@ -1517,42 +1517,169 @@ using namespace std;
 //     return 0;
 // }
 
-bool isEven(int n) {
-if (n % 2 == 0) {
-return true;
-}
-else {
-return false;
-}
+// bool isEven(int n) {
+// if (n % 2 == 0) {
+// return true;
+// }
+// else {
+// return false;
+// }
+// }
+
+// int main() {
+// int num1 = 10;
+// int num2 = 7;
+// int num3 = 24;
+
+// if (isEven(num1)) {
+//     cout << num1 << " is even" << endl;
+// }
+// else {
+//     cout << num1 << " is odd" << endl;
+// }
+
+// if (isEven(num2)) {
+//     cout << num2 << " is even" << endl;
+// }
+// else {
+//     cout << num2 << " is odd" << endl;
+// }
+
+// if (isEven(num3)) {
+//     cout << num3 << " is even" << endl;
+// }
+// else {  
+//     cout << num3 << " is odd" << endl;
+// }
+
+// return 0;
+
+// }
+
+// 1. Input scores
+void inputScores(int scores[], int size) {
+    for (int i = 0; i < size; i++) {
+        cout << "Enter score of match " << i + 1 << ": ";
+        cin >> scores[i];
+    }
 }
 
+// 2. Display scores
+void displayScores(int scores[], int size) {
+    cout << "\nAll Match Scores:\n";
+
+    for (int i = 0; i < size; i++) {
+        cout << "Match " << i + 1 << ": "
+             << scores[i] << endl;
+    }
+}
+
+// 3. Calculate total runs
+int calculateTotal(int scores[], int size) {
+    int total = 0;
+
+    for (int i = 0; i < size; i++) {
+        total = total + scores[i];
+    }
+
+    return total;
+}
+
+// 4. Calculate batting average
+float calculateAverage(int scores[], int size) {
+    int total = calculateTotal(scores, size);
+
+    return (float)total / size;
+}
+
+// 5. Find highest score
+int findHighest(int scores[], int size) {
+    int highest = scores[0];
+
+    for (int i = 1; i < size; i++) {
+        if (scores[i] > highest) {
+            highest = scores[i];
+        }
+    }
+
+    return highest;
+}
+
+// 6. Find lowest score
+int findLowest(int scores[], int size) {
+    int lowest = scores[0];
+
+    for (int i = 1; i < size; i++) {
+        if (scores[i] < lowest) {
+            lowest = scores[i];
+        }
+    }
+
+    return lowest;
+}
+
+// 7. Count scores above 50
+int countAbove50(int scores[], int size) {
+    int count = 0;
+
+    for (int i = 0; i < size; i++) {
+        if (scores[i] > 50) {
+            count++;
+        }
+    }
+
+    return count;
+}
+
+// 8. Search for a particular score
+int searchScore(int scores[], int size, int target) {
+    for (int i = 0; i < size; i++) {
+        if (scores[i] == target) {
+            return i;
+        }
+    }
+
+    return -1;
+}
+
+// Main function
 int main() {
-int num1 = 10;
-int num2 = 7;
-int num3 = 24;
 
-if (isEven(num1)) {
-    cout << num1 << " is even" << endl;
-}
-else {
-    cout << num1 << " is odd" << endl;
-}
+    const int SIZE = 10;
+    int scores[SIZE];
+    int target;
 
-if (isEven(num2)) {
-    cout << num2 << " is even" << endl;
-}
-else {
-    cout << num2 << " is odd" << endl;
-}
+    inputScores(scores, SIZE);
 
-if (isEven(num3)) {
-    cout << num3 << " is even" << endl;
-}
-else {  
-    cout << num3 << " is odd" << endl;
-    cout << num3 << " is odd" << endl;
-}
+    displayScores(scores, SIZE);
 
-return 0;
+    cout << "\nTotal Runs: "
+         << calculateTotal(scores, SIZE);
 
+    cout << "\nBatting Average: "
+         << calculateAverage(scores, SIZE);
+
+    cout << "\nHighest Score: "
+         << findHighest(scores, SIZE);
+
+    cout << "\nLowest Score: "
+         << findLowest(scores, SIZE);
+
+    cout << "\nScores Above 50: "
+         << countAbove50(scores, SIZE);
+
+    cout << "\nEnter score to search: ";
+    cin >> target;
+
+    int result = searchScore(scores, SIZE, target);
+
+    if (result != -1) {
+        cout << "Score found at Match "
+             << result + 1;
+    }
+    else {
+        cout << "Score not found!";
+    }
+
+    return 0;
 }
