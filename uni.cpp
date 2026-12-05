@@ -1716,7 +1716,7 @@ int findHighest(int scores[],int size){
    int highest = scores[0];
     for(int i=1;i<size;i++){
         if(scores[i] > highest){
-            highest == scores[i];
+             highest=scores[i];
         }
     }
     return highest;
@@ -1726,7 +1726,7 @@ int findLowest(int scores[],int size){
    int lowest = scores[0];
     for(int i=1;i<size;i++){
         if(scores[i] < lowest){
-            scores[i]= lowest;
+            lowest=scores[i];
         }
     }
     return lowest;
