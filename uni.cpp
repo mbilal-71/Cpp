@@ -1980,6 +1980,20 @@ int highestRevenueItem(double prices[],int quantity[],int size){
     return highest;
 }
 
+void fewthan10(string items[],double prices[],int quantity[],int size){
+    bool found = false;
+    for(int i=0;i<size;i++){
+        if(quantity[i]<10){
+            cout << items[i] << " - " << quantity[i] << " Units Sold\n";
+            found=true;
+
+        }
+    }
+    if(found==false){
+        cout << "Item not found less than 10";
+    }
+}
+
 
 int main(){
 
@@ -2005,7 +2019,9 @@ cout << "\nQuantity Sold: " << quantity[best];
 
 int highest = highestRevenueItem(prices,quantity,SIZE);
 cout << "\nHighest Revenue item is: " << items[highest];
-cout << "\nRevenue of highest item is: " << prices[highest] * quantity[highest];
+cout << "\nRevenue of highest item is: " << prices[highest] * quantity[highest] <<endl;
+
+fewthan10(items,prices,quantity,SIZE);
 
 
 
