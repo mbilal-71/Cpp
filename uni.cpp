@@ -1958,6 +1958,16 @@ int calculateTotalRevenue(double prices[],int quantity[], int size){
     return total;
 }
 
+int bestSellingItem(int quantity[],int size){
+    int highest = 0;
+    for(int i=1;i<size;i++){
+        if(quantity[i]>quantity[highest]){
+            highest = i;
+        }
+    }
+    return highest;
+}
+
 int main(){
 
 string items[SIZE] = {"Burger","Pizza","Pasta","Cake"};
@@ -1975,5 +1985,8 @@ displayQuantity(items,prices,quantity,SIZE);
 int total = calculateTotalRevenue(prices,quantity,SIZE);
 cout << "Total daily revenue is: " << total;
 
+int best = bestSellingItem(quantity,SIZE);
+cout << "\nBest Selling item is: " << items[best];
+cout << "\nQuantity Sold: " << quantity[best];
 return 0;
 }
