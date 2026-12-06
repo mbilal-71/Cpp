@@ -1968,6 +1968,19 @@ int bestSellingItem(int quantity[],int size){
     return highest;
 }
 
+int highestRevenueItem(double prices[],int quantity[],int size){
+    int highest = 0;
+    for(int i=1;i<size;i++){
+        double currentRevenue = prices[i]*quantity[i];
+        double highestRevenue = prices[highest]*quantity[highest];
+        if(currentRevenue>highestRevenue){
+            highest = i;
+        }
+    }
+    return highest;
+}
+
+
 int main(){
 
 string items[SIZE] = {"Burger","Pizza","Pasta","Cake"};
@@ -1980,6 +1993,7 @@ for(int i=0;i<SIZE;i++){
     cout << items[i] << " - ";
     cin >> quantity[i];
 }
+
 displayQuantity(items,prices,quantity,SIZE);
 
 int total = calculateTotalRevenue(prices,quantity,SIZE);
@@ -1988,5 +2002,12 @@ cout << "Total daily revenue is: " << total;
 int best = bestSellingItem(quantity,SIZE);
 cout << "\nBest Selling item is: " << items[best];
 cout << "\nQuantity Sold: " << quantity[best];
+
+int highest = highestRevenueItem(prices,quantity,SIZE);
+cout << "\nHighest Revenue item is: " << items[highest];
+cout << "\nRevenue of highest item is: " << prices[highest] * quantity[highest];
+
+
+
 return 0;
 }
