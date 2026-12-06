@@ -16,1449 +16,1447 @@ using namespace std;
 
 // int main()
 // {
-    // int marks1,marks2,marks3;
-    // int totalMarks = 300, obtainedMarks;
-    // double percentage;
-
-    // cout << "Enter marks1: ";
-    // cin >> marks1;
-    // cout << "Enter marks2: ";
-    // cin >> marks2;
-    // cout << "Enter marks3: ";
-    // cin >> marks3;
-
-    // totalMarks = marks1+marks2+marks3;
-    // percentage = (obtainedMarks/totalMarks)*100;
-
-    // cout << "Percentage is: " << percentage;
-
-    // int marks=40;
-    //     if(marks>=85)
-    //         cout << "A";
-    //     else if (marks>=70)
-    //         cout << "B";
-    //     else if (marks>=50)
-    //         cout << "C";
-    //     else
-    //     cout << "F";
-
-    // int age;
-    // cout << "Enter your age:";
-    // cin>>age;
-    // switch ((age>=18) && (age<=60))
-    // {
-    //     case 1:
-    //         cout << "You are eligible for driving license";
-    //         break;
-    //     case 0:
-    //     cout << "You are not eligible for driving license";
-    //     break;
-
-    // }
-
-    // string fruit;
-    // int choice;
-    // cout << "Enter your fav fruit" << endl;
-    // cin >> fruit;
-
-    // if (fruit == "mango")
-    // {
-    //     choice = 1;
-    // }
-    // else if (fruit == "apples")
-    // {
-    //     choice = 2;
-    // }
-    // else
-    // {
-    //     choice = 3;
-    // }
-
-    // switch (choice)
-    // {
-    // case 1:
-    //     cout << "I like mangoes";
-    //     break;
-    // case 2:
-    //     cout << "I like apples";
-    //     break;
-    // default:
-    //     cout << "I like all fruits";
-    // }
-
-    // int choice;
-    // cout << "1. Add  2. Subtract  3. Exit: ";
-    // cin >> choice;
-
-    // switch (choice) {
-    //     case 1: cout << "Add selected"; break;
-    //     case 2: cout << "Subtract selected"; break;
-    //     case 3: cout << "Goodbye"; break;
-    //     default: cout << "Invalid choice";
-    // }
-
-    // int choice,a,b;
-    // cout << "1. Add  2. Subtract  3. Mul 4. Div " << endl;
-    // cout << "Enter value of a and b" << endl;
-    // cin >> a >> b;
-    // cout << "Enter your choice: ";
-    // cin >> choice;
-
-    // switch(choice){
-    //     case 1: cout << "a + b is: " << a+b; break;
-    //     case 2: cout << "a - b is: " << a-b; break;
-    //     case 3: cout << "a * b is: " << a*b; break;
-    //     case 4: if (b != 0){
-    //          cout << "a / b is: " << double(a) / b;
-    //     }
-    //     else{
-    //         cout << "Error: Cannot divide by zero.";
-    //     } break;
-
-    //     default : cout << "Invalid Choice";
-    // }
-
-    // string username = "user";
-    // int password = 1234;
-    // string Username;
-    // int Password;
-    // cout << "Enter Username: ";
-    // cin >> Username;
-    // if (Username == username)
-    // {
-    //     cout << "Enter Password: ";
-    //     cin >> Password;
-    //     if (Password == password)
-    //     {
-    //         cout << "Login Successful!";
-    //     }
-    //     else
-    //     {
-    //         cout << "Login Failed! Incorrect Password.";
-    //     }
-    // }
-    // else
-    // {
-    //     cout << "\nUser not found!";
-    // }
-
-    // int age;
-    // string name;
-
-    // cout << "Enter your age: ";
-    // cin >> age;
-
-    // cin.ignore();
-
-    // cout << "Enter your full name: ";
-    // getline(cin, name);
-
-    // cout << "Age: " << age << endl;
-    // cout << "Name: " << name << endl;
-
-    // int num;
-    // cout << "Enter a number: ";
-    // cin >> num;
-
-    // if (num == 0){
-    //     cout << "Number is Zero";
-    // }
-    // else if (num > 0){
-    //     cout << "Number is positive";
-    // }else{
-    //     cout << "Number is negative";
-    // }
-
-    // int a,b;
-    // cout << "Enter value of a and b: " <<endl;
-    // cin >> a >> b;
-
-    // if(a>b){
-    //     cout << "a is greatest";
-    // }else{
-    //     cout << "b is greatest";
-    // }
-
-    // int marks;
-    // cout << "Enter your marks: ";
-    // cin >> marks;
-
-    // if (marks<0 || marks > 100) {
-    //     cout << "Invalid Marks";
-    // } else if (marks>=80 && marks<=100){
-    //     cout << "Your grade is A";
-    // } else if (marks>=70 && marks<80){
-    //     cout << "Your grade is B";
-    // } else if (marks>=60 && marks<70){
-    //     cout << "Your grade is C";
-    // } else {
-    //     cout << "Your grade is F";
-    // }
-
-    // int units;
-    // cout << "Enter units consumed: ";
-    // cin >> units;
-
-    // if (units < 0){
-    //     cout << "Invalid input! Units cannot be negative.";
-    // }else if (units <= 100){
-    //     cout << "Category: Up to 100 units";
-    // }else if (units <= 300) {
-    //     cout << "Category: 101-300 units";
-    // }else{
-    //     cout << "Category: Above 300 units";
-    // }
-
-    //     int choice;
-    //     cout << "Choices are: 1.Addition 2.Subtraction 3.Multiplication (Enter a number only): ";
-    //     cin >> choice;
-
-    //     if(choice==1){
-    //         cout << "You selected Addition";
-    //     } else if (choice==2){
-    //         cout << "You selected Subtraction";
-    //     } else if (choice==3){
-
-    // }    cout << "You selected Multiplication";
-    //     } else {
-    //         cout << "Invalid choice";
-    //     }
-
-    // double amount, discount, finalAmount;
-    // cout << "Enter purchase amount: Rs. ";
-    // cin >> amount;
-    // if (amount >= 5000){
-    //     discount = amount * 0.10;
-    // } else{
-    //     discount = 0;
-    // }
-    // finalAmount = amount - discount;
-    // cout << "Purchase Amount: Rs. " << amount << endl;
-    // cout << "Discount: Rs. " << discount << endl;
-    // cout << "Final Amount: Rs. " << finalAmount << endl;
-    // cout << "Final Amount: Rs. " << finalAmount << endl;
-
-    // int age;
-    // cout << "Enter your age: ";
-    // cin >> age;
-
-    // string result = (age>=18)? "Adult" : "Minor";
-    // cout << result;
-
-    // int a,b,c;
-
-    // cout << "Enter values of a, b & c: ";
-    // cin >> a >> b >> c;
-
-    // if(a>=b){
-    //     if(a>=c){
-    //         cout << "Greatest number is: " << a;
-    //     }else{
-    //         cout << "Greatest number is: " << c;
-    //     }
-    // }else{
-    //     if(b>=c){
-    //         cout << "Greatest number is: " << b;
-    //     } else{
-    //         cout << "Greatest number is: " << c;
-    //     }
-    // }
-
-    // int marks, attendance;
-
-    // cout << "Enter your Marks and Attendance: ";
-    // cin >> marks >> attendance;
-
-    // if(marks<0 || marks > 100 || attendance<0 || attendance >100){
-    //     cout << "Invalid inputs";
-    // }else{
-    //     if(marks>=80){
-    //         if(attendance>=90){
-    //         cout << "You are eligible for Scholarship";
-    //         } else {
-    //             cout << "90% of attendance is required for scholarship";
-    //         }
-    //     }else{
-    //         cout << "Minimum 80 marks are required for scholarship";
-    //     }
-    // }
-
-    // int choice;
-    // cout << "Choices are following. Select your choice" << endl;
-    // cout << "1. Monday 2. Tuesday 3. Wednesday 4. Thursday 5. Friday 6. Saturday 7. Sunday: ";
-    // cin >> choice;
-    // switch (choice) {
-    // case 1: cout << "You selected Monday";
-    // break;
-    // case 2: cout << "You selected Tuesday";
-    // break;
-    // case 3: cout << "You selected Wednesday";
-    // break;
-    // case 4: cout << "You selected Thursday";
-    // break;
-    // case 5: cout <<"You selected Friday";
-    // break;
-    // case 6: cout << "You selected Saturday";
-    // break;
-    // case 7: cout << "You selected Sunday";
-    // break;
-    // default: cout << "invalid choice";
-    // }
-
-    // double a, b;
-    // int choice;
-    // cout << "Enter two numbers: ";
-    // cin >> a >> b;
-    // cout << "1. Add\n2. Subtract\n3. Multiply\n4. Divison\nChoose : ";
-    // cin >> choice;
-    // switch (choice) {
-    //     case 1:
-    //         cout << "Result: " << a + b << "\n";
-    //         break;
-    //     case 2:
-    //         cout << "Result: " << a - b << "\n";
-    //         break;
-    //     case 3:
-    //         cout << "Result: " << a * b << "\n";
-    //         break;
-    //     case 4:
-    //         if (b != 0) {
-    //             cout << "Result: " << a / b << "\n";
-    //         } else {
-    //             cout << "Cannot divide by zero\n";
-    //         }
-    //         break;
-    //     default:
-    //         cout << "Invalid choice\n";
-    // }
-
-    // int choice, age;
-    // double price;
-    // cout << "1. Standard Ticket (Rs. 500)" << endl;
-    // cout << "2. Premium Ticket (Rs. 800)" << endl;
-    // cout << "Enter ticket type: ";
-    // cin >> choice;
-    // switch (choice) {
-    // case 1:
-    //     price = 500;
-    //     cout << "Enter your age: ";
-    //     cin >> age;
-    //     if (age >= 0 && age <= 120){
-    //         if (age < 12){
-    //             price = price * 0.5;
-    //         }
-    //         cout << "Final Price: Rs. " << price << endl;
-    //     }
-    //     else{
-    //         cout << "Invalid age!" << endl;
-    //     }
-    //     break;
-    // case 2:
-    //     price = 800;
-    //     cout << "Enter your age: ";
-    //     cin >> age;
-    //     if (age >= 0 && age <= 120){
-    //         if (age < 12)
-    //         {
-    //             price = price * 0.5;
-    //         }
-    //         cout << "Final Price: Rs. " << price << endl;
-    //     }
-    //     else {
-    //         cout << "Invalid age!" << endl;
-    //     }
-    //     break;
-    // default:
-    //     cout << "Invalid ticket type!" << endl;
-    // }
-
-    // double a, b;
-    // int choice;
-    // cout << "Enter two numbers: ";
-    // cin >> a >> b;
-    // cout << "1. Add\n2. Subtract\n3. Multiply\nChoose: ";
-    // cin >> choice;
-    // switch (choice) {
-    //     case 1:
-    //         cout << "Result: " << a + b << "\n";
-    //     case 2:
-    //         cout << "Result: " << a - b << "\n";
-    //         break;
-    //     case 3:
-    //         cout << "Result: " << a * b << "\n";
-    //         break;
-    //     default:
-    //         cout << "Invalid choice\n";
-    // }
-
-    // int attendance, marks;
-    // cout << "Enter attendance and marks (0-100): ";
-    // cin >> attendance >> marks;
-    // if (attendance < 0 || attendance > 100 ||
-    //     marks < 0 || marks > 100) {
-    //     cout << "Invalid input\n";
-    // } else {
-    //     if (attendance >= 75) {
-    //         if (marks >= 50) {
-    //             cout << "Eligible\n";
-    //         } else {
-    //             cout << "Not eligible: low marks\n";
-    //         }
-    //     } else {
-    //         cout << "Not eligible: low attendance\n";
-    //     }
-    // }
-
-    // int pin;
-    // int correctPin = 1234;
-    // int attempts = 0;
-
-    // while (pin != correctPin && attempts < 3)
-    // {
-    //     cout << "Enter your PIN: ";
-    //     cin >> pin;
-
-    //     if (pin == correctPin)
-    //     {
-    //         cout << "Correct PIN! Access Granted." << endl;
-    //     }
-    //     else
-    //     {
-    //         cout << "Incorrect PIN!" << endl;
-    //     }
-
-    //     attempts++;
-    // }
-
-    // if (pin != correctPin)
-    // {
-    //     cout << "Your card has been blocked!" << endl;
-    // }
-
-    // int pin;
-    // int correctPin = 1234;
-    // int attempts = 0;
-
-    // while (pin != correctPin && attempts < 3)
-    // {
-    //     cout << "Enter your PIN: ";
-    //     cin >> pin;
-
-    //     attempts++;
-    // }
-
-    // while (pin != correctPin)
-    // {
-    //     cout << "Your card has been blocked!" << endl;
-    //     break;
-    // }
-
-    // int pin = 0;
-    // int correctPin = 1234;
-    // int attempts = 0;
-
-    // while (pin != correctPin && attempts < 3)
-    // {
-    //     cout << "Enter your PIN: ";
-    //     cin >> pin;
-
-    //     while (pin != correctPin && attempts == 2)
-    //     {
-    //         cout << "Your card has been blocked!" << endl;
-    //         break;
-    //     }
-    //     attempts++;
-
-    // }
-
-    // int pin,attempts=0;
-    // int correctPin=1234;
-
-    // while (pin!=correctPin && attempts<3){
-    //    cout << "Enter Pin: ";
-    //    cin >> pin;
-    //    attempts++;
-    // }
-    // if(pin!=correctPin){
-    //     cout << "Your card has been blocked";
-    // }
-
-    // int pin = 0;
-    // int correctPin = 1234;
-    // int attempts = 0;
-
-    // while (pin != correctPin && attempts < 3)
-    // {
-    //     cout << "Enter your PIN: ";
-    //     cin >> pin;
-
-    //     while (pin == correctPin)
-    //     {
-    //         cout << "Access Granted!" << endl;
-    //        break;
-    //     }
-
-    //     while (pin != correctPin && attempts == 2)
-    //     {
-    //         cout << "Your card has been blocked!" << endl;
-    //         break;
-    //     }
-
-    //     attempts++;
-    // }
-
-    // int amount, total = 0;
-    // cout << "Enter amount: ";
-    // cin >> amount;
-    // while (amount != -1) {
-    //     total += amount;
-    //     cout << "Enter another amount (put -1 to stop): ";
-    //     cin >> amount;
-    // }
-    // cout << "Total = " << total << '\n';
-
-    //    int i=5;
-
-    //    while(i<5){
-    //     cout << i;
-    //     i= i+1;
-    //    }
-
-    // do
-    // {
-    //     cout << i;
-    //     i = i + 1;
-    // }
-    // while (i < 5);
-
-    // int mark;
-    // int passCount = 0;
-    // int failCount = 0;
-    // int invalidCount = 0;
-
-    // cout << "Enter student marks (-1 to stop): ";
-    // cin >> mark;
-
-    // while (mark != -1)
-    // {
-    //     if (mark < 0 || mark > 100)
-    //     {
-    //         cout << "Invalid Marks!" << endl;
-    //         invalidCount++;
-    //     }
-    //     else if (mark < 50)
-    //     {
-    //         cout << "Fail" << endl;
-    //         failCount++;
-    //     }
-    //     else
-    //     {
-    //         cout << "Pass" << endl;
-    //         passCount++;
-    //     }
-
-    //     cout << "Enter next student's marks (-1 to stop): ";
-    //     cin >> mark;
-    // }
-
-    // cout << "Total Passed Students: " << passCount << endl;
-    // cout << "Total Failed Students: " << failCount << endl;
-    // cout << "Total Invalid Marks: " << invalidCount << endl;
-
-    // int i, num, rows;
-    // cout << "Enter a number for which you want to print Table: ";
-    // cin >> num;
-    // cout << "Enter how many roes of table you want to print: ";
-    // cin >> rows;
-
-    // for(i=1;i<=rows;i++){
-    //     cout << num << " * " << i <<  " = " << num * i << endl;
-    // }
-
-    // int mark;
-    // do {
-    //     cout << "Enter a mark (0-100): ";
-    //     cin >> mark;
-    // } while (mark < 0 || mark > 100);
-    // cout << "Accepted: " << mark << '\n';
-
-    // int mark;
-    // int passCount = 0;
-    // int failCount = 0;
-
-    // cout << "Enter student marks (-1 to stop): ";
-    // cin >> mark;
-
-    // while (mark != -1)
-    // {
-    //     if (mark < 0 || mark > 100)
-    //     {
-    //         cout << "Invalid Mark!" << endl;
-    //     }
-    //     else if (mark >= 50)
-    //     {
-    //         cout << "Pass" << endl;
-    //         passCount++;
-    //     }
-    //     else
-    //     {
-    //         cout << "Fail" << endl;
-    //         failCount++;
-    //     }
-
-    //     cout << "\nEnter next student's marks (-1 to stop): ";
-    //     cin >> mark;
-    // }
-
-    // cout << "Total Passes: " << passCount << endl;
-    // cout << "Total Failures: " << failCount << endl;
-
-    // int mark;
-    // int attempts = 0;
-
-    // do
-    // {
-    //     cout << "Enter marks (0-100, Put -1 to stop): ";
-    //     cin >> mark;
-
-    //     attempts++;
-
-    // } while (mark < 0 || mark > 100);
-
-    // cout << "\nAccepted Marks: " << mark << endl;
-    // cout << "Total Attempts: " << attempts << endl;
-
-    // const int SIZE = 5;
-    // int marks[SIZE];
-    // for (int i = 0; i < SIZE; ++i) {
-    //     cin >> marks[i];
-    // }
-    // int total = 0;
-    // int smallest = marks[0], largest = marks[0];
-    // for (int i = 0; i < SIZE; ++i) {
-    //     cout << marks[i] << " ";
-    //     total += marks[i];
-    //     if (marks[i] < smallest) smallest = marks[i];
-    //     if (marks[i] > largest) largest = marks[i];
-    // }
-    // cout << "\nTotal: " << total;
-    // cout << "\nAverage: " << static_cast<double>(total) / SIZE;
-    // cout << "\nMinimum: " << smallest;
-    // cout << "\nMaximum: " << largest << "\n";
-
-    //     const int size = 5;
-    //     int values[size]= {10,20,30,40,50};
-    //     int target, foundIndex= -1;
-    //     cout << "Enter targeted value you want to know index of: ";
-    //     cin>> target;
-
-    //     for(int i=1;i<size;i++){
-    //         if(values[i]==target){
-    //             foundIndex==i;
-    //             break;
-    //         }
-    //     }
-    // if(foundIndex==-1){
-    //     cout << "index not found";
-    // }else{
-    //     cout << foundIndex;
-    // }
-
-    // const int SIZE = 5;
-    // int values[SIZE] = {12, 7, 25, 7, 30};
-    // int target, foundIndex = -1;
-    // cout << "Enter targeted value you want to know index of: ";
-    // cin >> target;
-    // for (int i = 0; i < SIZE; ++i) {
-    //     if (values[i] == target) {
-    //         foundIndex = i;
-    //         break;
-    //     }
-    // }
-    // if (foundIndex == -1) cout << "Not found\n";
-    // else cout << "Found at index " << foundIndex << "\n";
-
-    // char name[20];
-    // cout << "Enter your name: ";
-    // cin.getline(name, 20);
-    // int length=0;
-    // while (name[length]!='\0')
-    // {
-    //     length++;
-    // }
-    // cout << "Text: " << name <<endl;
-    // cout << "Length: " << length;
-
-    // char text[20];
-    // cout << "Enter your text: ";
-    // cin.getline(text,20);
-    // char targetedChar;
-    // cout << "Write a Character you want to find index of: ";
-    // cin >> targetedChar;
-    // int foundIndex= -1;
-
-    // for (int i = 0; text[i]!='\0'; i++)
-    // {
-    //    if(text[i]==targetedChar){
-    //      foundIndex= i;
-    //      break;
-    //    }
-    // }
-    // if(foundIndex==-1){
-    //     cout << "No index found";
-    // }else{
-    //     cout << "Found at index: " << foundIndex;
-    // }
-
-    // int size;
-    // cout << "Enter array size: ";
-    // cin >> size;
-    // int* arr = new int[size];
-    // cout << "Enter elements: ";
-    // for (int i = 0; i < size; i++)
-    // {
-    //     cin >> arr[i];
-    // }
-    // for (int i = 0; i < size; i++)
-    // {
-    //     cout << arr[i] << " ";
-    // // }
-    // // delete[] arr;
-
-    // int size;
-    // cout << "enter size of array: ";
-    // cin >> size;
-    // int* arr= new int[size];
-    // cout << "Enter elements: ";
-    // for(int i=0;i<size;i++){
-    //     cin >> arr[i];
-    // }
-
-    // for(int i=0;i<size;i++){
-    //     cout << arr[i] << " ";
-    // }
-    // delete[] arr;
-
-    // int marks[5];
-    // int total=0 ,passed = 0;
-    // int minimum, maximum;
-    // double average;
-
-    // for (int i = 0; i < 5; i++)
-    // {
-    //     do
-    //     {
-    //         cout << "Enter marks for student " << i + 1 << ": ";
-    //         cin >> marks[i];
-
-    //         if (marks[i] < 0 || marks[i] > 100)
-    //         {
-    //             cout << "Invalid marks! Enter marks between 0 and 100." << endl;
-    //         }
-
-    //     } while (marks[i] < 0 || marks[i] > 100);
-    // }
-
-    // minimum = marks[0];
-    // maximum = marks[0];
-
-    // for (int i = 0; i < 5; i++)
-    // {
-    //     total += marks[i];
-
-    //     if (marks[i] >= 50)
-    //     {
-    //         passed++;
-    //     }
-
-    //     if (marks[i] < minimum)
-    //     {
-    //         minimum = marks[i];
-    //     }
-
-    //     if (marks[i] > maximum)
-    //     {
-    //         maximum = marks[i];
-    //     }
-    // }
-
-    // average = (double)total / 5;
-
-    // cout << "\nAll Marks: ";
-
-    // for (int i = 0; i < 5; i++)
-    // {
-    //     cout << marks[i] << " ";
-    // }
-
-    // cout << "\nTotal Marks: " << total;
-    // cout << "\nAverage Marks: " << average;
-    // cout << "\nMinimum Marks: " << minimum;
-    // cout << "\nMaximum Marks: " << maximum;
-    // cout << "\nPassed Students: " << passed;
-
-    // int arr[6];
-    // int target, index = -1;
-    // int replacement;
-
-    // // Input six integers
-    // cout << "Enter six integers: ";
-
-    // for (int i = 0; i < 6; i++)
-    // {
-    //     cin >> arr[i];
-    // }
-
-    // // Input search target
-    // cout << "Enter number to search: ";
-    // cin >> target;
-
-    // // Linear Search
-    // for (int i = 0; i < 6; i++)
-    // {
-    //     if (arr[i] == target)
-    //     {
-    //         index = i;
-    //         break;
-    //     }
-    // }
-
-    // // Check if target is found
-    // if (index != -1)
-    // {
-    //     cout << "Number found at index: " << index << endl;
-
-    //     cout << "Enter replacement value: ";
-    //     cin >> replacement;
-
-    //     arr[index] = replacement;
-    // }
-    // else
-    // {
-    //     cout << "Not found" << endl;
-    // }
-
-    // // Display updated array
-    // cout << "Updated Array: ";
-
-    // for (int i = 0; i < 6; i++)
-    // {
-    //     cout << arr[i] << " ";
-    // }
-
-    // char text[40];
-    // int length = 0;
-    // int vowels = 0;
-
-    // // Input a complete line
-    // cout << "Enter a line: ";
-    // cin.getline(text, 40);
-
-    // // Traverse the character array
-    // for (int i = 0; text[i] != '\0'; i++)
-    // {
-    //     length++;
-
-    //     // Check vowels
-    //     if (text[i] == 'a' || text[i] == 'e' ||
-    //         text[i] == 'i' || text[i] == 'o' ||
-    //         text[i] == 'u' || text[i] == 'A' ||
-    //         text[i] == 'E' || text[i] == 'I' ||
-    //         text[i] == 'O' || text[i] == 'U')
-    //     {
-    //         vowels++;
-    //     }
-    // }
-
-    // // Display results
-    // cout << "\nOriginal Line: " << text;
-    // cout << "\nTotal Characters: " << length;
-    // cout << "\nTotal Vowels: " << vowels;
-
-    //  int numbers[5];
-
-    // // Input array elements
-    // cout << "Enter five numbers: ";
-
-    // for (int i = 0; i < 5; i++)
-    // {
-    //     cin >> numbers[i];
-    // }
-
-    // // Display index and value
-    // cout << "\nOriginal Array:" << endl;
-
-    // for (int i = 0; i < 5; i++)
-    // {
-    //     cout << "Index " << i << " = " << numbers[i] << endl;
-    // }
-
-    // // Display array in reverse order
-    // cout << "\nReverse Array: ";
-
-    // for (int i = 4; i >= 0; i--)
-    // {
-    //     cout << numbers[i] << " ";
-    // }
-
-    // int arr[6];
-    // int target;
-    // int count = 0;
-
-    // // Input array elements
-    // cout << "Enter six integers: ";
-
-    // for (int i = 0; i < 6; i++)
-    // {
-    //     cin >> arr[i];
-    // }
-
-    // // Input search target
-    // cout << "Enter target number: ";
-    // cin >> target;
-
-    // // Search for all matches
-    // for (int i = 0; i < 6; i++)
-    // {
-    //     if (arr[i] == target)
-    //     {
-    //         cout << "Match found at index: " << i << endl;
-    //         count++;
-    //     }
-    // }
-
-    // // Display total matches
-    // cout << "Total matches: " << count << endl;
-
-    // if (count == 0)
-    // {
-    //     cout << "Not found" << endl;
-    // }
-
-    // char text[40];
-    // char target;
-    // int count = 0;
-
-    // cout << "Enter a line: ";
-    // cin.getline(text, 40);
-
-    // cout << "Your line: " << text << endl;
-
-    // cout << "Enter character to search: ";
-    // cin >> target;
-
-    // for (int i = 0; text[i] != '\0'; i++)
-    // {
-    //     if (text[i] == target)
-    //     {
-    //         cout << "Found at index: " << i << endl;
-    //         count++;
-    //     }
-    // }
-
-    // if (count == 0)
-    // {
-    //     cout << "Not found" << endl;
-    // }
-    // else
-    // {
-    //     cout << "Total matches: " << count << endl;
-    // }
-
-    // Step 1: Declare array and pointer
-    // int values[4];
-    // int* p = values;
-
-    // // Step 2: Input through pointer
-    // cout << "Enter 4 integers: ";
-
-    // for (int i = 0; i < 4; i++)
-    // {
-    //     cin >> *(p + i);
-    // }
-
-    // // Step 3: Display through pointer
-    // cout << "Array elements: ";
-
-    // for (int i = 0; i < 4; i++)
-    // {
-    //     cout << *(p + i) << " ";
-    // }
-
-    // // Step 4: Add 5 to second element
-    // *(p + 1) = *(p + 1) + 5;
-
-    // cout << "\nUpdated second element: "
-    //      << values[1] << endl;
-
-    // // Step 5: Declare pointer array
-    // int* links[4] = {
-    //     &values[0],
-    //     &values[1],
-    //     &values[2],
-    //     &values[3]
-    // };
-
-    // // Step 6: Update last element
-    // *links[3] = 100;
-
-    // // Step 7: Display original array
-    // cout << "Final array: ";
-
-    // for (int i = 0; i < 4; i++)
-    // {
-    //     cout << values[i] << " ";
-
-    // }
-
-    //     int i=1;
-    //     int sum=0;
-    //    do{
-    //     sum+=i;
-    //     i++;
-    //    }while(i<=5);
-    //    cout << sum;
-
-    //     for(int n = 1; n <= 5; n++)
-    // {
-    //     for(int i = 1; i <= 10; i++)
-    //     {
-    //         cout << n * i << " ";
-    //     }
-    //     cout << endl;
-    // }
-
-    // int bubble;
-    // int arr[7]= {89,52,100,2,8,69,1};
-    //     for(int i=0;i<7;i++){
-    //         for(int j=0;j<6-i;j++){
-    //             if(arr[j]>arr[j+1]){
-    //                 bubble= arr[j];
-    //                 arr[j]=arr[j+1];
-    //                 arr[j+1]=bubble;
-    //             }
-    //         }
-    //     }
-    // for(int i=0;i<7;i++){
-    //     cout << arr[i] << " ";
-    // }
-
-    // int A[5]={20,40,10,30,50};
-    // int n=5;
-    // for(int i=0;i<=n-1;i++){
-    //     for(int j=0;j<n-i-1;j++){
-    //         if(A[j]>A[j+1]){
-    //             swap(A[j], A[j+1]);
-    //         }
-    //     }
-    // }
-    //  for(int i=0;i<=n-1;i++){
-    //     cout << A[i] << " ";
-    //  }
-
-    //  int arr[5] = {50, 20, 40, 10, 30};
-
-    //     int n = 5;
-
-    //     for (int i = 0; i < n - 1; i++)
-    //     {
-    //         for (int j = 0; j < n - i - 1; j++)
-    //         {
-    //             if (arr[j] < arr[j + 1])
-    //             {
-    //                 swap(arr[j], arr[j + 1]);
-    //             }
-    //         }
-    //     }
-
-    //     cout << "Sorted Array: ";
-
-    //     for (int i = 0; i < n; i++)
-    //     {
-    //         cout << arr[i] << " ";
-    //     }
-
-    // int arr[5] = {89, 52, 100, 2, 8};
-    //     int n = 5;
-    //     int maxIndex, temp;
-
-    //     for(int i = 0; i < n - 1; i++)
-    //     {
-    //         maxIndex = i;
-
-    //         for(int j = i + 1; j < n; j++)
-    //         {
-    //             if(arr[j] < arr[maxIndex])
-    //             {
-    //                 maxIndex = j;
-    //             }
-    //         }
-
-    //         temp = arr[i];
-    //         arr[i] = arr[maxIndex];
-    //         arr[maxIndex] = temp;
-    //     }
-
-    //     for(int i = 0; i < n; i++)
-    //     {
-    //         cout << arr[i] << " ";
-    //     }
-
-    // int age;
-    // string name;
-
-    // cout << "Enter your age: ";
-    // cin >> age;
-
-    // cin.ignore();
-
-    // cout << "Enter your full name: ";
-    // getline(cin, name);
-
-    // cout << "Age: " << age << endl;
-    // cout << "Name: " << name << endl;
-
-    // string language;
-    // cout << "Enter your favourite Programming Language: ";
-    // getline(cin,language);
-
-    // while(language!= ""){
-    //     cout << "Your favourite programming Language is: " << language;
-    //     cout << "\nEnter another language (press enter stop): ";
-    //     getline(cin,language);
-    // }
-    // cout << "Thank you for your response";
-
-    // int a=30;
-    // a+=10;
-    // cout << "Value of a after a+=10 is: " << a <<endl;
-    // a-=10;
-    // cout << "Value of a after a-=10 is: " << a <<endl;
-    // a*=10;
-    // cout << "Value of a after a*=10 is: " << a <<endl;
-
-    // int x = 10;
-
-    // x += 5;
-    // cout << "After += 5: " << x << endl;
-
-    // x++;
-    // cout << "After increment: " << x << endl;
-
-    // x--;
-    // cout << "After decrement: " << x << endl;
-
-    // int a=8,b=3;
-    // int result = a + b;
-    // cout << "1. " << result << endl;
-
-    // result += 2;
-    // cout << "2. " << result << endl;
-
-    // a++;
-    // cout << "3. " << a << endl;
-
-    // result = a * b;
-    // cout << "4. " << result << endl;
-
-    // int age;
-    //     cout << "Enter age: ";
-    //     cin >> age;
-
-    //     if (age >= 18) {
-    //         cout << "Eligible by age requirement.";
-    //     } else {
-    //         cout << "Not eligible by age requirement.";
-    //     }
-
-    // int choice;
-    //     cout << "Choices are:\n1. Addition\n2. Subtraction\n3. Multiplication\nChoice(Enter a number only): ";
-    //     cin >> choice;
-
-    // double amount, discount, finalAmount;
-    // cout << "Enter purchase amount: Rs. ";
-    // cin >> amount;
-    // if (amount >= 5000) {
-    //     discount = amount * 0.10;
-    // } else {
-    //     discount = 0;
-    // }
-    // finalAmount = amount - discount;
-    // cout << "Purchase Amount: Rs. " << amount << endl;
-    // cout << "Discount: Rs. " << discount << endl;
-    // cout << "Final Amount: Rs. " << finalAmount << endl;
-
-    // int a, b, c;
-    // cout << "Enter three numbers: ";
-    // cin >> a >> b >> c;
-
-    // if (a > b)
-    // {
-    //     if (a > c)
-    //     {
-    //         cout << "a is greater";
-    //     }
-    //     else
-    //     {
-    //         cout << "c is greater: " << c;
-    //     }
-    // }
-    // else
-    // {
-    //     if (b >= c)
-    //     {
-    //         cout << "Greatest number is: " << b;
-    //     }
-    //     else
-    //     {
-    //         cout << "Greatest number is: " << c;
-    //     }
-    // }
-
-    // int age, choice;
-    // double price;
-    // cout << "Choices are following:\n";
-    // cout << "1. Standard ticket Rs.500\n2. Premium ticket price Rs:800\n";
-    // cout << "Enter your choice: ";
-    // cin >> choice;
-
-    // switch (choice)
-    // {
-    // case 1:
-    //     price = 500;
-    //     cout << "Enter your age: ";
-    //     cin >> age;
-    //     if (age > 0 && age < 120)
-    //     {
-    //         if (age < 12)
-    //         {
-    //             price *= 0.5;
-    //             cout << "Final price is: " << price;
-    //         }
-    //         else
-    //         {
-    //             cout << "Full price charged";
-    //         }
-    //     }
-    //     break;
-
-    // case 2:
-    //     price = 800;
-    //     cout << "Enter your age: ";
-    //     cin >> age;
-    //     if (age < 12)
-    //     {
-    //         price *= 0.5;
-    //         cout << "Final price is: " << price;
-    //     }
-    //     else
-    //     {
-    //         cout << "Full price charged";
-    //     }
-    //     break;
-
-    // default:
-    //     cout << "invalid choice";
-    //     break;
-    // }
-
-    // int choice, age;
-    //     double price;
-    //     cout << "1. Standard Ticket (Rs. 500)" << endl;
-    //     cout << "2. Premium Ticket (Rs. 800)" << endl;
-    //     cout << "Enter ticket type: ";
-    //     cin >> choice;
-    //     switch (choice) {
-    //     case 1:
-    //         price = 500;
-    //         cout << "Enter your age: ";
-    //         cin >> age;
-    //         if (age >= 0 && age <= 120) {
-    //             if (age < 12) {
-    //                 price = price * 0.5;
-    //             }
-    //             cout << "Final Price: Rs. " << price << endl;
-    //         } else {
-    //             cout << "Invalid age!" << endl;
-    //         }
-    //         break;
-    //     case 2:
-    //         price = 800;
-    //         cout << "Enter your age: ";
-    //         cin >> age;
-    //         if (age >= 0 && age <= 120) {
-    //             if (age < 12)
-    //             {
-    //                 price = price * 0.5;
-    //             }
-    //             cout << "Final Price: Rs. " << price << endl;
-    //         } else {
-    //             cout << "Invalid age!" << endl;
-    //         }
-    //         break;
-    //     default:
-    //         cout << "Invalid ticket type!" << endl;
-
-    // int marks, income, attendance;
-    // double fee = 50000, rate = 0;
-
-    // cout << "Enter marks, income and attendance: ";
-    // cin >> marks >> income >> attendance;
-
-    // if (marks < 0 || marks > 100 ||
-    //     income < 0 ||
-    //     attendance < 0 || attendance > 100)
-    // {
-
-    //     cout << "Invalid input\n";
-    // }
-    // else
-    // {
-    //     if (marks >= 85)
-    //     {
-    //         if (attendance >= 90)
-    //         {
-    //             if (income <= 40000)
-    //                 rate = 75;
-    //             else
-    //                 rate = 50;
-    //         }
-    //         else
-    //         {
-    //             if (attendance >= 75)
-    //                 rate = 25;
-    //             else
-    //                 rate = 0;
-    //         }
-    //     }
-    //     else
-    //     {
-    //         if (marks >= 70)
-    //         {
-    //             if (attendance >= 75)
-    //             {
-    //                 if (income <= 40000)
-    //                     rate = 50;
-    //                 else
-    //                     rate = 25;
-    //             }
-    //             else
-    //             {
-    //                 rate = 0;
-    //             }
-    //         }
-    //         else
-    //         {
-    //             rate = 0;
-    //         }
-    //     }
-
-    //     double concession = fee * rate / 100;
-    //     double payable = fee - concession;
-
-    //     cout << "Concession percentage: " << rate << "%\n";
-    //     cout << "Concession amount: " << concession << "\n";
-    //     cout << "Fee payable: " << payable << "\n";
-
-    //     if (rate > 0)
-    //         cout << "Fee support approved\n";
-    //     else
-    //         cout << "Not eligible for fee support\n";
-    // }
-
-
-    // int saving, total, day, target, remaining;
-
-    // // Variable Initialization
-    // total = 0;
-    // day = 1;
-    // target = 2000;
-
-    // // Loop for 5 Days
-    // while (day <= 5)
-    // {
-    //     // Input Validation
-    //     do
-    //     {
-    //         cout << "Enter savings for day " << day << ": ";
-    //         cin >> saving;
-
-    //         if (saving < 0)
-    //         {
-    //             cout << "Invalid input! Please enter again.\n";
-    //         }
-
-    //     } while (saving < 0);
-
-    //     // Add Valid Savings
-    //     total = total + saving;
-
-    //     // Increment Day
-    //     day++;
-    // }
-
-    // // Display Total Savings
-    // cout << "\nTotal Savings: Rs. " << total << endl;
-
-    // // Check Savings Target
-    // if (total >= target)
-    // {
-    //     remaining = total - target; 
-
-    //     cout << "You can plan your visit home.\n";
-    //     cout << "Amount left after paying Rs. 2000: Rs. "
-    //          << remaining << endl;
-    // }
-    // else
-    // {
-    //     remaining = target - total;
-
-    //     cout << "Additional amount needed: Rs. "
-    //          << remaining << endl;
-    // }
-
-    //   int marks[5];
-    // int total = 0;
-    // int passed = 0;
-    // double average;
-
-    // // Input Marks of Five Students
-    // cout << "Enter marks of five students:\n";
-
-    // for (int i = 0; i < 5; i++)
-    // {
-    //     cout << "Student " << i + 1 << ": ";
-    //     cin >> marks[i];
-    // }
-
-    // // Display Marks and Results
-    // cout << "\nStudent Results:\n";
-
-    // for (int i = 0; i < 5; i++)
-    // {
-    //     cout << "Student " << i + 1 << " Marks: " << marks[i];
-
-    //     if (marks[i] >= 50)
-    //     {
-    //         cout << " - Pass\n";
-    //         passed++;
-    //     }
-    //     else
-    //     {
-    //         cout << " - Needs practice\n";
-    //     }
-
-    //     total = total + marks[i];
-    // }
-
-    // // Calculate Average
-    // average = (double)total / 5;
-
-    // // Display Final Statistics
-    // cout << "\nClass Total: " << total;
-    // cout << "\nClass Average: " << average;
-    // cout << "\nStudents Passed: " << passed;
-
+// int marks1,marks2,marks3;
+// int totalMarks = 300, obtainedMarks;
+// double percentage;
+
+// cout << "Enter marks1: ";
+// cin >> marks1;
+// cout << "Enter marks2: ";
+// cin >> marks2;
+// cout << "Enter marks3: ";
+// cin >> marks3;
+
+// totalMarks = marks1+marks2+marks3;
+// percentage = (obtainedMarks/totalMarks)*100;
+
+// cout << "Percentage is: " << percentage;
+
+// int marks=40;
+//     if(marks>=85)
+//         cout << "A";
+//     else if (marks>=70)
+//         cout << "B";
+//     else if (marks>=50)
+//         cout << "C";
+//     else
+//     cout << "F";
+
+// int age;
+// cout << "Enter your age:";
+// cin>>age;
+// switch ((age>=18) && (age<=60))
+// {
+//     case 1:
+//         cout << "You are eligible for driving license";
+//         break;
+//     case 0:
+//     cout << "You are not eligible for driving license";
+//     break;
+
+// }
+
+// string fruit;
+// int choice;
+// cout << "Enter your fav fruit" << endl;
+// cin >> fruit;
+
+// if (fruit == "mango")
+// {
+//     choice = 1;
+// }
+// else if (fruit == "apples")
+// {
+//     choice = 2;
+// }
+// else
+// {
+//     choice = 3;
+// }
+
+// switch (choice)
+// {
+// case 1:
+//     cout << "I like mangoes";
+//     break;
+// case 2:
+//     cout << "I like apples";
+//     break;
+// default:
+//     cout << "I like all fruits";
+// }
+
+// int choice;
+// cout << "1. Add  2. Subtract  3. Exit: ";
+// cin >> choice;
+
+// switch (choice) {
+//     case 1: cout << "Add selected"; break;
+//     case 2: cout << "Subtract selected"; break;
+//     case 3: cout << "Goodbye"; break;
+//     default: cout << "Invalid choice";
+// }
+
+// int choice,a,b;
+// cout << "1. Add  2. Subtract  3. Mul 4. Div " << endl;
+// cout << "Enter value of a and b" << endl;
+// cin >> a >> b;
+// cout << "Enter your choice: ";
+// cin >> choice;
+
+// switch(choice){
+//     case 1: cout << "a + b is: " << a+b; break;
+//     case 2: cout << "a - b is: " << a-b; break;
+//     case 3: cout << "a * b is: " << a*b; break;
+//     case 4: if (b != 0){
+//          cout << "a / b is: " << double(a) / b;
+//     }
+//     else{
+//         cout << "Error: Cannot divide by zero.";
+//     } break;
+
+//     default : cout << "Invalid Choice";
+// }
+
+// string username = "user";
+// int password = 1234;
+// string Username;
+// int Password;
+// cout << "Enter Username: ";
+// cin >> Username;
+// if (Username == username)
+// {
+//     cout << "Enter Password: ";
+//     cin >> Password;
+//     if (Password == password)
+//     {
+//         cout << "Login Successful!";
+//     }
+//     else
+//     {
+//         cout << "Login Failed! Incorrect Password.";
+//     }
+// }
+// else
+// {
+//     cout << "\nUser not found!";
+// }
+
+// int age;
+// string name;
+
+// cout << "Enter your age: ";
+// cin >> age;
+
+// cin.ignore();
+
+// cout << "Enter your full name: ";
+// getline(cin, name);
+
+// cout << "Age: " << age << endl;
+// cout << "Name: " << name << endl;
+
+// int num;
+// cout << "Enter a number: ";
+// cin >> num;
+
+// if (num == 0){
+//     cout << "Number is Zero";
+// }
+// else if (num > 0){
+//     cout << "Number is positive";
+// }else{
+//     cout << "Number is negative";
+// }
+
+// int a,b;
+// cout << "Enter value of a and b: " <<endl;
+// cin >> a >> b;
+
+// if(a>b){
+//     cout << "a is greatest";
+// }else{
+//     cout << "b is greatest";
+// }
+
+// int marks;
+// cout << "Enter your marks: ";
+// cin >> marks;
+
+// if (marks<0 || marks > 100) {
+//     cout << "Invalid Marks";
+// } else if (marks>=80 && marks<=100){
+//     cout << "Your grade is A";
+// } else if (marks>=70 && marks<80){
+//     cout << "Your grade is B";
+// } else if (marks>=60 && marks<70){
+//     cout << "Your grade is C";
+// } else {
+//     cout << "Your grade is F";
+// }
+
+// int units;
+// cout << "Enter units consumed: ";
+// cin >> units;
+
+// if (units < 0){
+//     cout << "Invalid input! Units cannot be negative.";
+// }else if (units <= 100){
+//     cout << "Category: Up to 100 units";
+// }else if (units <= 300) {
+//     cout << "Category: 101-300 units";
+// }else{
+//     cout << "Category: Above 300 units";
+// }
+
+//     int choice;
+//     cout << "Choices are: 1.Addition 2.Subtraction 3.Multiplication (Enter a number only): ";
+//     cin >> choice;
+
+//     if(choice==1){
+//         cout << "You selected Addition";
+//     } else if (choice==2){
+//         cout << "You selected Subtraction";
+//     } else if (choice==3){
+
+// }    cout << "You selected Multiplication";
+//     } else {
+//         cout << "Invalid choice";
+//     }
+
+// double amount, discount, finalAmount;
+// cout << "Enter purchase amount: Rs. ";
+// cin >> amount;
+// if (amount >= 5000){
+//     discount = amount * 0.10;
+// } else{
+//     discount = 0;
+// }
+// finalAmount = amount - discount;
+// cout << "Purchase Amount: Rs. " << amount << endl;
+// cout << "Discount: Rs. " << discount << endl;
+// cout << "Final Amount: Rs. " << finalAmount << endl;
+// cout << "Final Amount: Rs. " << finalAmount << endl;
+
+// int age;
+// cout << "Enter your age: ";
+// cin >> age;
+
+// string result = (age>=18)? "Adult" : "Minor";
+// cout << result;
+
+// int a,b,c;
+
+// cout << "Enter values of a, b & c: ";
+// cin >> a >> b >> c;
+
+// if(a>=b){
+//     if(a>=c){
+//         cout << "Greatest number is: " << a;
+//     }else{
+//         cout << "Greatest number is: " << c;
+//     }
+// }else{
+//     if(b>=c){
+//         cout << "Greatest number is: " << b;
+//     } else{
+//         cout << "Greatest number is: " << c;
+//     }
+// }
+
+// int marks, attendance;
+
+// cout << "Enter your Marks and Attendance: ";
+// cin >> marks >> attendance;
+
+// if(marks<0 || marks > 100 || attendance<0 || attendance >100){
+//     cout << "Invalid inputs";
+// }else{
+//     if(marks>=80){
+//         if(attendance>=90){
+//         cout << "You are eligible for Scholarship";
+//         } else {
+//             cout << "90% of attendance is required for scholarship";
+//         }
+//     }else{
+//         cout << "Minimum 80 marks are required for scholarship";
+//     }
+// }
+
+// int choice;
+// cout << "Choices are following. Select your choice" << endl;
+// cout << "1. Monday 2. Tuesday 3. Wednesday 4. Thursday 5. Friday 6. Saturday 7. Sunday: ";
+// cin >> choice;
+// switch (choice) {
+// case 1: cout << "You selected Monday";
+// break;
+// case 2: cout << "You selected Tuesday";
+// break;
+// case 3: cout << "You selected Wednesday";
+// break;
+// case 4: cout << "You selected Thursday";
+// break;
+// case 5: cout <<"You selected Friday";
+// break;
+// case 6: cout << "You selected Saturday";
+// break;
+// case 7: cout << "You selected Sunday";
+// break;
+// default: cout << "invalid choice";
+// }
+
+// double a, b;
+// int choice;
+// cout << "Enter two numbers: ";
+// cin >> a >> b;
+// cout << "1. Add\n2. Subtract\n3. Multiply\n4. Divison\nChoose : ";
+// cin >> choice;
+// switch (choice) {
+//     case 1:
+//         cout << "Result: " << a + b << "\n";
+//         break;
+//     case 2:
+//         cout << "Result: " << a - b << "\n";
+//         break;
+//     case 3:
+//         cout << "Result: " << a * b << "\n";
+//         break;
+//     case 4:
+//         if (b != 0) {
+//             cout << "Result: " << a / b << "\n";
+//         } else {
+//             cout << "Cannot divide by zero\n";
+//         }
+//         break;
+//     default:
+//         cout << "Invalid choice\n";
+// }
+
+// int choice, age;
+// double price;
+// cout << "1. Standard Ticket (Rs. 500)" << endl;
+// cout << "2. Premium Ticket (Rs. 800)" << endl;
+// cout << "Enter ticket type: ";
+// cin >> choice;
+// switch (choice) {
+// case 1:
+//     price = 500;
+//     cout << "Enter your age: ";
+//     cin >> age;
+//     if (age >= 0 && age <= 120){
+//         if (age < 12){
+//             price = price * 0.5;
+//         }
+//         cout << "Final Price: Rs. " << price << endl;
+//     }
+//     else{
+//         cout << "Invalid age!" << endl;
+//     }
+//     break;
+// case 2:
+//     price = 800;
+//     cout << "Enter your age: ";
+//     cin >> age;
+//     if (age >= 0 && age <= 120){
+//         if (age < 12)
+//         {
+//             price = price * 0.5;
+//         }
+//         cout << "Final Price: Rs. " << price << endl;
+//     }
+//     else {
+//         cout << "Invalid age!" << endl;
+//     }
+//     break;
+// default:
+//     cout << "Invalid ticket type!" << endl;
+// }
+
+// double a, b;
+// int choice;
+// cout << "Enter two numbers: ";
+// cin >> a >> b;
+// cout << "1. Add\n2. Subtract\n3. Multiply\nChoose: ";
+// cin >> choice;
+// switch (choice) {
+//     case 1:
+//         cout << "Result: " << a + b << "\n";
+//     case 2:
+//         cout << "Result: " << a - b << "\n";
+//         break;
+//     case 3:
+//         cout << "Result: " << a * b << "\n";
+//         break;
+//     default:
+//         cout << "Invalid choice\n";
+// }
+
+// int attendance, marks;
+// cout << "Enter attendance and marks (0-100): ";
+// cin >> attendance >> marks;
+// if (attendance < 0 || attendance > 100 ||
+//     marks < 0 || marks > 100) {
+//     cout << "Invalid input\n";
+// } else {
+//     if (attendance >= 75) {
+//         if (marks >= 50) {
+//             cout << "Eligible\n";
+//         } else {
+//             cout << "Not eligible: low marks\n";
+//         }
+//     } else {
+//         cout << "Not eligible: low attendance\n";
+//     }
+// }
+
+// int pin;
+// int correctPin = 1234;
+// int attempts = 0;
+
+// while (pin != correctPin && attempts < 3)
+// {
+//     cout << "Enter your PIN: ";
+//     cin >> pin;
+
+//     if (pin == correctPin)
+//     {
+//         cout << "Correct PIN! Access Granted." << endl;
+//     }
+//     else
+//     {
+//         cout << "Incorrect PIN!" << endl;
+//     }
+
+//     attempts++;
+// }
+
+// if (pin != correctPin)
+// {
+//     cout << "Your card has been blocked!" << endl;
+// }
+
+// int pin;
+// int correctPin = 1234;
+// int attempts = 0;
+
+// while (pin != correctPin && attempts < 3)
+// {
+//     cout << "Enter your PIN: ";
+//     cin >> pin;
+
+//     attempts++;
+// }
+
+// while (pin != correctPin)
+// {
+//     cout << "Your card has been blocked!" << endl;
+//     break;
+// }
+
+// int pin = 0;
+// int correctPin = 1234;
+// int attempts = 0;
+
+// while (pin != correctPin && attempts < 3)
+// {
+//     cout << "Enter your PIN: ";
+//     cin >> pin;
+
+//     while (pin != correctPin && attempts == 2)
+//     {
+//         cout << "Your card has been blocked!" << endl;
+//         break;
+//     }
+//     attempts++;
+
+// }
+
+// int pin,attempts=0;
+// int correctPin=1234;
+
+// while (pin!=correctPin && attempts<3){
+//    cout << "Enter Pin: ";
+//    cin >> pin;
+//    attempts++;
+// }
+// if(pin!=correctPin){
+//     cout << "Your card has been blocked";
+// }
+
+// int pin = 0;
+// int correctPin = 1234;
+// int attempts = 0;
+
+// while (pin != correctPin && attempts < 3)
+// {
+//     cout << "Enter your PIN: ";
+//     cin >> pin;
+
+//     while (pin == correctPin)
+//     {
+//         cout << "Access Granted!" << endl;
+//        break;
+//     }
+
+//     while (pin != correctPin && attempts == 2)
+//     {
+//         cout << "Your card has been blocked!" << endl;
+//         break;
+//     }
+
+//     attempts++;
+// }
+
+// int amount, total = 0;
+// cout << "Enter amount: ";
+// cin >> amount;
+// while (amount != -1) {
+//     total += amount;
+//     cout << "Enter another amount (put -1 to stop): ";
+//     cin >> amount;
+// }
+// cout << "Total = " << total << '\n';
+
+//    int i=5;
+
+//    while(i<5){
+//     cout << i;
+//     i= i+1;
+//    }
+
+// do
+// {
+//     cout << i;
+//     i = i + 1;
+// }
+// while (i < 5);
+
+// int mark;
+// int passCount = 0;
+// int failCount = 0;
+// int invalidCount = 0;
+
+// cout << "Enter student marks (-1 to stop): ";
+// cin >> mark;
+
+// while (mark != -1)
+// {
+//     if (mark < 0 || mark > 100)
+//     {
+//         cout << "Invalid Marks!" << endl;
+//         invalidCount++;
+//     }
+//     else if (mark < 50)
+//     {
+//         cout << "Fail" << endl;
+//         failCount++;
+//     }
+//     else
+//     {
+//         cout << "Pass" << endl;
+//         passCount++;
+//     }
+
+//     cout << "Enter next student's marks (-1 to stop): ";
+//     cin >> mark;
+// }
+
+// cout << "Total Passed Students: " << passCount << endl;
+// cout << "Total Failed Students: " << failCount << endl;
+// cout << "Total Invalid Marks: " << invalidCount << endl;
+
+// int i, num, rows;
+// cout << "Enter a number for which you want to print Table: ";
+// cin >> num;
+// cout << "Enter how many roes of table you want to print: ";
+// cin >> rows;
+
+// for(i=1;i<=rows;i++){
+//     cout << num << " * " << i <<  " = " << num * i << endl;
+// }
+
+// int mark;
+// do {
+//     cout << "Enter a mark (0-100): ";
+//     cin >> mark;
+// } while (mark < 0 || mark > 100);
+// cout << "Accepted: " << mark << '\n';
+
+// int mark;
+// int passCount = 0;
+// int failCount = 0;
+
+// cout << "Enter student marks (-1 to stop): ";
+// cin >> mark;
+
+// while (mark != -1)
+// {
+//     if (mark < 0 || mark > 100)
+//     {
+//         cout << "Invalid Mark!" << endl;
+//     }
+//     else if (mark >= 50)
+//     {
+//         cout << "Pass" << endl;
+//         passCount++;
+//     }
+//     else
+//     {
+//         cout << "Fail" << endl;
+//         failCount++;
+//     }
+
+//     cout << "\nEnter next student's marks (-1 to stop): ";
+//     cin >> mark;
+// }
+
+// cout << "Total Passes: " << passCount << endl;
+// cout << "Total Failures: " << failCount << endl;
+
+// int mark;
+// int attempts = 0;
+
+// do
+// {
+//     cout << "Enter marks (0-100, Put -1 to stop): ";
+//     cin >> mark;
+
+//     attempts++;
+
+// } while (mark < 0 || mark > 100);
+
+// cout << "\nAccepted Marks: " << mark << endl;
+// cout << "Total Attempts: " << attempts << endl;
+
+// const int SIZE = 5;
+// int marks[SIZE];
+// for (int i = 0; i < SIZE; ++i) {
+//     cin >> marks[i];
+// }
+// int total = 0;
+// int smallest = marks[0], largest = marks[0];
+// for (int i = 0; i < SIZE; ++i) {
+//     cout << marks[i] << " ";
+//     total += marks[i];
+//     if (marks[i] < smallest) smallest = marks[i];
+//     if (marks[i] > largest) largest = marks[i];
+// }
+// cout << "\nTotal: " << total;
+// cout << "\nAverage: " << static_cast<double>(total) / SIZE;
+// cout << "\nMinimum: " << smallest;
+// cout << "\nMaximum: " << largest << "\n";
+
+//     const int size = 5;
+//     int values[size]= {10,20,30,40,50};
+//     int target, foundIndex= -1;
+//     cout << "Enter targeted value you want to know index of: ";
+//     cin>> target;
+
+//     for(int i=1;i<size;i++){
+//         if(values[i]==target){
+//             foundIndex==i;
+//             break;
+//         }
+//     }
+// if(foundIndex==-1){
+//     cout << "index not found";
+// }else{
+//     cout << foundIndex;
+// }
+
+// const int SIZE = 5;
+// int values[SIZE] = {12, 7, 25, 7, 30};
+// int target, foundIndex = -1;
+// cout << "Enter targeted value you want to know index of: ";
+// cin >> target;
+// for (int i = 0; i < SIZE; ++i) {
+//     if (values[i] == target) {
+//         foundIndex = i;
+//         break;
+//     }
+// }
+// if (foundIndex == -1) cout << "Not found\n";
+// else cout << "Found at index " << foundIndex << "\n";
+
+// char name[20];
+// cout << "Enter your name: ";
+// cin.getline(name, 20);
+// int length=0;
+// while (name[length]!='\0')
+// {
+//     length++;
+// }
+// cout << "Text: " << name <<endl;
+// cout << "Length: " << length;
+
+// char text[20];
+// cout << "Enter your text: ";
+// cin.getline(text,20);
+// char targetedChar;
+// cout << "Write a Character you want to find index of: ";
+// cin >> targetedChar;
+// int foundIndex= -1;
+
+// for (int i = 0; text[i]!='\0'; i++)
+// {
+//    if(text[i]==targetedChar){
+//      foundIndex= i;
+//      break;
+//    }
+// }
+// if(foundIndex==-1){
+//     cout << "No index found";
+// }else{
+//     cout << "Found at index: " << foundIndex;
+// }
+
+// int size;
+// cout << "Enter array size: ";
+// cin >> size;
+// int* arr = new int[size];
+// cout << "Enter elements: ";
+// for (int i = 0; i < size; i++)
+// {
+//     cin >> arr[i];
+// }
+// for (int i = 0; i < size; i++)
+// {
+//     cout << arr[i] << " ";
+// // }
+// // delete[] arr;
+
+// int size;
+// cout << "enter size of array: ";
+// cin >> size;
+// int* arr= new int[size];
+// cout << "Enter elements: ";
+// for(int i=0;i<size;i++){
+//     cin >> arr[i];
+// }
+
+// for(int i=0;i<size;i++){
+//     cout << arr[i] << " ";
+// }
+// delete[] arr;
+
+// int marks[5];
+// int total=0 ,passed = 0;
+// int minimum, maximum;
+// double average;
+
+// for (int i = 0; i < 5; i++)
+// {
+//     do
+//     {
+//         cout << "Enter marks for student " << i + 1 << ": ";
+//         cin >> marks[i];
+
+//         if (marks[i] < 0 || marks[i] > 100)
+//         {
+//             cout << "Invalid marks! Enter marks between 0 and 100." << endl;
+//         }
+
+//     } while (marks[i] < 0 || marks[i] > 100);
+// }
+
+// minimum = marks[0];
+// maximum = marks[0];
+
+// for (int i = 0; i < 5; i++)
+// {
+//     total += marks[i];
+
+//     if (marks[i] >= 50)
+//     {
+//         passed++;
+//     }
+
+//     if (marks[i] < minimum)
+//     {
+//         minimum = marks[i];
+//     }
+
+//     if (marks[i] > maximum)
+//     {
+//         maximum = marks[i];
+//     }
+// }
+
+// average = (double)total / 5;
+
+// cout << "\nAll Marks: ";
+
+// for (int i = 0; i < 5; i++)
+// {
+//     cout << marks[i] << " ";
+// }
+
+// cout << "\nTotal Marks: " << total;
+// cout << "\nAverage Marks: " << average;
+// cout << "\nMinimum Marks: " << minimum;
+// cout << "\nMaximum Marks: " << maximum;
+// cout << "\nPassed Students: " << passed;
+
+// int arr[6];
+// int target, index = -1;
+// int replacement;
+
+// // Input six integers
+// cout << "Enter six integers: ";
+
+// for (int i = 0; i < 6; i++)
+// {
+//     cin >> arr[i];
+// }
+
+// // Input search target
+// cout << "Enter number to search: ";
+// cin >> target;
+
+// // Linear Search
+// for (int i = 0; i < 6; i++)
+// {
+//     if (arr[i] == target)
+//     {
+//         index = i;
+//         break;
+//     }
+// }
+
+// // Check if target is found
+// if (index != -1)
+// {
+//     cout << "Number found at index: " << index << endl;
+
+//     cout << "Enter replacement value: ";
+//     cin >> replacement;
+
+//     arr[index] = replacement;
+// }
+// else
+// {
+//     cout << "Not found" << endl;
+// }
+
+// // Display updated array
+// cout << "Updated Array: ";
+
+// for (int i = 0; i < 6; i++)
+// {
+//     cout << arr[i] << " ";
+// }
+
+// char text[40];
+// int length = 0;
+// int vowels = 0;
+
+// // Input a complete line
+// cout << "Enter a line: ";
+// cin.getline(text, 40);
+
+// // Traverse the character array
+// for (int i = 0; text[i] != '\0'; i++)
+// {
+//     length++;
+
+//     // Check vowels
+//     if (text[i] == 'a' || text[i] == 'e' ||
+//         text[i] == 'i' || text[i] == 'o' ||
+//         text[i] == 'u' || text[i] == 'A' ||
+//         text[i] == 'E' || text[i] == 'I' ||
+//         text[i] == 'O' || text[i] == 'U')
+//     {
+//         vowels++;
+//     }
+// }
+
+// // Display results
+// cout << "\nOriginal Line: " << text;
+// cout << "\nTotal Characters: " << length;
+// cout << "\nTotal Vowels: " << vowels;
+
+//  int numbers[5];
+
+// // Input array elements
+// cout << "Enter five numbers: ";
+
+// for (int i = 0; i < 5; i++)
+// {
+//     cin >> numbers[i];
+// }
+
+// // Display index and value
+// cout << "\nOriginal Array:" << endl;
+
+// for (int i = 0; i < 5; i++)
+// {
+//     cout << "Index " << i << " = " << numbers[i] << endl;
+// }
+
+// // Display array in reverse order
+// cout << "\nReverse Array: ";
+
+// for (int i = 4; i >= 0; i--)
+// {
+//     cout << numbers[i] << " ";
+// }
+
+// int arr[6];
+// int target;
+// int count = 0;
+
+// // Input array elements
+// cout << "Enter six integers: ";
+
+// for (int i = 0; i < 6; i++)
+// {
+//     cin >> arr[i];
+// }
+
+// // Input search target
+// cout << "Enter target number: ";
+// cin >> target;
+
+// // Search for all matches
+// for (int i = 0; i < 6; i++)
+// {
+//     if (arr[i] == target)
+//     {
+//         cout << "Match found at index: " << i << endl;
+//         count++;
+//     }
+// }
+
+// // Display total matches
+// cout << "Total matches: " << count << endl;
+
+// if (count == 0)
+// {
+//     cout << "Not found" << endl;
+// }
+
+// char text[40];
+// char target;
+// int count = 0;
+
+// cout << "Enter a line: ";
+// cin.getline(text, 40);
+
+// cout << "Your line: " << text << endl;
+
+// cout << "Enter character to search: ";
+// cin >> target;
+
+// for (int i = 0; text[i] != '\0'; i++)
+// {
+//     if (text[i] == target)
+//     {
+//         cout << "Found at index: " << i << endl;
+//         count++;
+//     }
+// }
+
+// if (count == 0)
+// {
+//     cout << "Not found" << endl;
+// }
+// else
+// {
+//     cout << "Total matches: " << count << endl;
+// }
+
+// Step 1: Declare array and pointer
+// int values[4];
+// int* p = values;
+
+// // Step 2: Input through pointer
+// cout << "Enter 4 integers: ";
+
+// for (int i = 0; i < 4; i++)
+// {
+//     cin >> *(p + i);
+// }
+
+// // Step 3: Display through pointer
+// cout << "Array elements: ";
+
+// for (int i = 0; i < 4; i++)
+// {
+//     cout << *(p + i) << " ";
+// }
+
+// // Step 4: Add 5 to second element
+// *(p + 1) = *(p + 1) + 5;
+
+// cout << "\nUpdated second element: "
+//      << values[1] << endl;
+
+// // Step 5: Declare pointer array
+// int* links[4] = {
+//     &values[0],
+//     &values[1],
+//     &values[2],
+//     &values[3]
+// };
+
+// // Step 6: Update last element
+// *links[3] = 100;
+
+// // Step 7: Display original array
+// cout << "Final array: ";
+
+// for (int i = 0; i < 4; i++)
+// {
+//     cout << values[i] << " ";
+
+// }
+
+//     int i=1;
+//     int sum=0;
+//    do{
+//     sum+=i;
+//     i++;
+//    }while(i<=5);
+//    cout << sum;
+
+//     for(int n = 1; n <= 5; n++)
+// {
+//     for(int i = 1; i <= 10; i++)
+//     {
+//         cout << n * i << " ";
+//     }
+//     cout << endl;
+// }
+
+// int bubble;
+// int arr[7]= {89,52,100,2,8,69,1};
+//     for(int i=0;i<7;i++){
+//         for(int j=0;j<6-i;j++){
+//             if(arr[j]>arr[j+1]){
+//                 bubble= arr[j];
+//                 arr[j]=arr[j+1];
+//                 arr[j+1]=bubble;
+//             }
+//         }
+//     }
+// for(int i=0;i<7;i++){
+//     cout << arr[i] << " ";
+// }
+
+// int A[5]={20,40,10,30,50};
+// int n=5;
+// for(int i=0;i<=n-1;i++){
+//     for(int j=0;j<n-i-1;j++){
+//         if(A[j]>A[j+1]){
+//             swap(A[j], A[j+1]);
+//         }
+//     }
+// }
+//  for(int i=0;i<=n-1;i++){
+//     cout << A[i] << " ";
+//  }
+
+//  int arr[5] = {50, 20, 40, 10, 30};
+
+//     int n = 5;
+
+//     for (int i = 0; i < n - 1; i++)
+//     {
+//         for (int j = 0; j < n - i - 1; j++)
+//         {
+//             if (arr[j] < arr[j + 1])
+//             {
+//                 swap(arr[j], arr[j + 1]);
+//             }
+//         }
+//     }
+
+//     cout << "Sorted Array: ";
+
+//     for (int i = 0; i < n; i++)
+//     {
+//         cout << arr[i] << " ";
+//     }
+
+// int arr[5] = {89, 52, 100, 2, 8};
+//     int n = 5;
+//     int maxIndex, temp;
+
+//     for(int i = 0; i < n - 1; i++)
+//     {
+//         maxIndex = i;
+
+//         for(int j = i + 1; j < n; j++)
+//         {
+//             if(arr[j] < arr[maxIndex])
+//             {
+//                 maxIndex = j;
+//             }
+//         }
+
+//         temp = arr[i];
+//         arr[i] = arr[maxIndex];
+//         arr[maxIndex] = temp;
+//     }
+
+//     for(int i = 0; i < n; i++)
+//     {
+//         cout << arr[i] << " ";
+//     }
+
+// int age;
+// string name;
+
+// cout << "Enter your age: ";
+// cin >> age;
+
+// cin.ignore();
+
+// cout << "Enter your full name: ";
+// getline(cin, name);
+
+// cout << "Age: " << age << endl;
+// cout << "Name: " << name << endl;
+
+// string language;
+// cout << "Enter your favourite Programming Language: ";
+// getline(cin,language);
+
+// while(language!= ""){
+//     cout << "Your favourite programming Language is: " << language;
+//     cout << "\nEnter another language (press enter stop): ";
+//     getline(cin,language);
+// }
+// cout << "Thank you for your response";
+
+// int a=30;
+// a+=10;
+// cout << "Value of a after a+=10 is: " << a <<endl;
+// a-=10;
+// cout << "Value of a after a-=10 is: " << a <<endl;
+// a*=10;
+// cout << "Value of a after a*=10 is: " << a <<endl;
+
+// int x = 10;
+
+// x += 5;
+// cout << "After += 5: " << x << endl;
+
+// x++;
+// cout << "After increment: " << x << endl;
+
+// x--;
+// cout << "After decrement: " << x << endl;
+
+// int a=8,b=3;
+// int result = a + b;
+// cout << "1. " << result << endl;
+
+// result += 2;
+// cout << "2. " << result << endl;
+
+// a++;
+// cout << "3. " << a << endl;
+
+// result = a * b;
+// cout << "4. " << result << endl;
+
+// int age;
+//     cout << "Enter age: ";
+//     cin >> age;
+
+//     if (age >= 18) {
+//         cout << "Eligible by age requirement.";
+//     } else {
+//         cout << "Not eligible by age requirement.";
+//     }
+
+// int choice;
+//     cout << "Choices are:\n1. Addition\n2. Subtraction\n3. Multiplication\nChoice(Enter a number only): ";
+//     cin >> choice;
+
+// double amount, discount, finalAmount;
+// cout << "Enter purchase amount: Rs. ";
+// cin >> amount;
+// if (amount >= 5000) {
+//     discount = amount * 0.10;
+// } else {
+//     discount = 0;
+// }
+// finalAmount = amount - discount;
+// cout << "Purchase Amount: Rs. " << amount << endl;
+// cout << "Discount: Rs. " << discount << endl;
+// cout << "Final Amount: Rs. " << finalAmount << endl;
+
+// int a, b, c;
+// cout << "Enter three numbers: ";
+// cin >> a >> b >> c;
+
+// if (a > b)
+// {
+//     if (a > c)
+//     {
+//         cout << "a is greater";
+//     }
+//     else
+//     {
+//         cout << "c is greater: " << c;
+//     }
+// }
+// else
+// {
+//     if (b >= c)
+//     {
+//         cout << "Greatest number is: " << b;
+//     }
+//     else
+//     {
+//         cout << "Greatest number is: " << c;
+//     }
+// }
+
+// int age, choice;
+// double price;
+// cout << "Choices are following:\n";
+// cout << "1. Standard ticket Rs.500\n2. Premium ticket price Rs:800\n";
+// cout << "Enter your choice: ";
+// cin >> choice;
+
+// switch (choice)
+// {
+// case 1:
+//     price = 500;
+//     cout << "Enter your age: ";
+//     cin >> age;
+//     if (age > 0 && age < 120)
+//     {
+//         if (age < 12)
+//         {
+//             price *= 0.5;
+//             cout << "Final price is: " << price;
+//         }
+//         else
+//         {
+//             cout << "Full price charged";
+//         }
+//     }
+//     break;
+
+// case 2:
+//     price = 800;
+//     cout << "Enter your age: ";
+//     cin >> age;
+//     if (age < 12)
+//     {
+//         price *= 0.5;
+//         cout << "Final price is: " << price;
+//     }
+//     else
+//     {
+//         cout << "Full price charged";
+//     }
+//     break;
+
+// default:
+//     cout << "invalid choice";
+//     break;
+// }
+
+// int choice, age;
+//     double price;
+//     cout << "1. Standard Ticket (Rs. 500)" << endl;
+//     cout << "2. Premium Ticket (Rs. 800)" << endl;
+//     cout << "Enter ticket type: ";
+//     cin >> choice;
+//     switch (choice) {
+//     case 1:
+//         price = 500;
+//         cout << "Enter your age: ";
+//         cin >> age;
+//         if (age >= 0 && age <= 120) {
+//             if (age < 12) {
+//                 price = price * 0.5;
+//             }
+//             cout << "Final Price: Rs. " << price << endl;
+//         } else {
+//             cout << "Invalid age!" << endl;
+//         }
+//         break;
+//     case 2:
+//         price = 800;
+//         cout << "Enter your age: ";
+//         cin >> age;
+//         if (age >= 0 && age <= 120) {
+//             if (age < 12)
+//             {
+//                 price = price * 0.5;
+//             }
+//             cout << "Final Price: Rs. " << price << endl;
+//         } else {
+//             cout << "Invalid age!" << endl;
+//         }
+//         break;
+//     default:
+//         cout << "Invalid ticket type!" << endl;
+
+// int marks, income, attendance;
+// double fee = 50000, rate = 0;
+
+// cout << "Enter marks, income and attendance: ";
+// cin >> marks >> income >> attendance;
+
+// if (marks < 0 || marks > 100 ||
+//     income < 0 ||
+//     attendance < 0 || attendance > 100)
+// {
+
+//     cout << "Invalid input\n";
+// }
+// else
+// {
+//     if (marks >= 85)
+//     {
+//         if (attendance >= 90)
+//         {
+//             if (income <= 40000)
+//                 rate = 75;
+//             else
+//                 rate = 50;
+//         }
+//         else
+//         {
+//             if (attendance >= 75)
+//                 rate = 25;
+//             else
+//                 rate = 0;
+//         }
+//     }
+//     else
+//     {
+//         if (marks >= 70)
+//         {
+//             if (attendance >= 75)
+//             {
+//                 if (income <= 40000)
+//                     rate = 50;
+//                 else
+//                     rate = 25;
+//             }
+//             else
+//             {
+//                 rate = 0;
+//             }
+//         }
+//         else
+//         {
+//             rate = 0;
+//         }
+//     }
+
+//     double concession = fee * rate / 100;
+//     double payable = fee - concession;
+
+//     cout << "Concession percentage: " << rate << "%\n";
+//     cout << "Concession amount: " << concession << "\n";
+//     cout << "Fee payable: " << payable << "\n";
+
+//     if (rate > 0)
+//         cout << "Fee support approved\n";
+//     else
+//         cout << "Not eligible for fee support\n";
+// }
+
+// int saving, total, day, target, remaining;
+
+// // Variable Initialization
+// total = 0;
+// day = 1;
+// target = 2000;
+
+// // Loop for 5 Days
+// while (day <= 5)
+// {
+//     // Input Validation
+//     do
+//     {
+//         cout << "Enter savings for day " << day << ": ";
+//         cin >> saving;
+
+//         if (saving < 0)
+//         {
+//             cout << "Invalid input! Please enter again.\n";
+//         }
+
+//     } while (saving < 0);
+
+//     // Add Valid Savings
+//     total = total + saving;
+
+//     // Increment Day
+//     day++;
+// }
+
+// // Display Total Savings
+// cout << "\nTotal Savings: Rs. " << total << endl;
+
+// // Check Savings Target
+// if (total >= target)
+// {
+//     remaining = total - target;
+
+//     cout << "You can plan your visit home.\n";
+//     cout << "Amount left after paying Rs. 2000: Rs. "
+//          << remaining << endl;
+// }
+// else
+// {
+//     remaining = target - total;
+
+//     cout << "Additional amount needed: Rs. "
+//          << remaining << endl;
+// }
+
+//   int marks[5];
+// int total = 0;
+// int passed = 0;
+// double average;
+
+// // Input Marks of Five Students
+// cout << "Enter marks of five students:\n";
+
+// for (int i = 0; i < 5; i++)
+// {
+//     cout << "Student " << i + 1 << ": ";
+//     cin >> marks[i];
+// }
+
+// // Display Marks and Results
+// cout << "\nStudent Results:\n";
+
+// for (int i = 0; i < 5; i++)
+// {
+//     cout << "Student " << i + 1 << " Marks: " << marks[i];
+
+//     if (marks[i] >= 50)
+//     {
+//         cout << " - Pass\n";
+//         passed++;
+//     }
+//     else
+//     {
+//         cout << " - Needs practice\n";
+//     }
+
+//     total = total + marks[i];
+// }
+
+// // Calculate Average
+// average = (double)total / 5;
+
+// // Display Final Statistics
+// cout << "\nClass Total: " << total;
+// cout << "\nClass Average: " << average;
+// cout << "\nStudents Passed: " << passed;
 
 // int mark;
 //     do {
@@ -1467,7 +1465,6 @@ using namespace std;
 //     } while (mark < 0 || mark > 100);
 //     cout << "Accepted: " << mark << '\n';
 //     cout << "Accepted: " << mark << '\n';
-    
 
 //     return 0;
 // }
@@ -1548,7 +1545,7 @@ using namespace std;
 // if (isEven(num3)) {
 //     cout << num3 << " is even" << endl;
 // }
-// else {  
+// else {
 //     cout << num3 << " is odd" << endl;
 // }
 
@@ -1557,227 +1554,227 @@ using namespace std;
 // }
 
 // 1. Input scores
-void inputScores(int scores[], int size) {
-    for (int i = 0; i < size; i++) {
-        cout << "Enter score of match " << i + 1 << ": ";
-        cin >> scores[i];
-    }
-}
+// void inputScores(int scores[], int size) {
+//     for (int i = 0; i < size; i++) {
+//         cout << "Enter score of match " << i + 1 << ": ";
+//         cin >> scores[i];
+//     }
+// }
 
-// 2. Display scores
-void displayScores(int scores[], int size) {
-    cout << "\nAll Match Scores:\n";
+// // 2. Display scores
+// void displayScores(int scores[], int size) {
+//     cout << "\nAll Match Scores:\n";
 
-    for (int i = 0; i < size; i++) {
-        cout << "Match " << i + 1 << ": "
-             << scores[i] << endl;
-    }
-}
+//     for (int i = 0; i < size; i++) {
+//         cout << "Match " << i + 1 << ": "
+//              << scores[i] << endl;
+//     }
+// }
 
-// 3. Calculate total runs
-int calculateTotal(int scores[], int size) {
-    int total = 0;
+// // 3. Calculate total runs
+// int calculateTotal(int scores[], int size) {
+//     int total = 0;
 
-    for (int i = 0; i < size; i++) {
-        total = total + scores[i];
-    }
+//     for (int i = 0; i < size; i++) {
+//         total = total + scores[i];
+//     }
 
-    return total;
-}
+//     return total;
+// }
 
-// 4. Calculate batting average
-float calculateAverage(int scores[], int size) {
-    int total = calculateTotal(scores, size);
+// // 4. Calculate batting average
+// float calculateAverage(int scores[], int size) {
+//     int total = calculateTotal(scores, size);
 
-    return (float)total / size;
-}
+//     return (float)total / size;
+// }
 
-// 5. Find highest score
-int findHighest(int scores[], int size) {
-    int highest = scores[0];
+// // 5. Find highest score
+// int findHighest(int scores[], int size) {
+//     int highest = scores[0];
 
-    for (int i = 1; i < size; i++) {
-        if (scores[i] > highest) {
-            highest = scores[i];
-        }
-    }
+//     for (int i = 1; i < size; i++) {
+//         if (scores[i] > highest) {
+//             highest = scores[i];
+//         }
+//     }
 
-    return highest;
-}
+//     return highest;
+// }
 
-// 6. Find lowest score
-int findLowest(int scores[], int size) {
-    int lowest = scores[0];
+// // 6. Find lowest score
+// int findLowest(int scores[], int size) {
+//     int lowest = scores[0];
 
-    for (int i = 1; i < size; i++) {
-        if (scores[i] < lowest) {
-            lowest = scores[i];
-        }
-    }
+//     for (int i = 1; i < size; i++) {
+//         if (scores[i] < lowest) {
+//             lowest = scores[i];
+//         }
+//     }
 
-    return lowest;
-}
+//     return lowest;
+// }
 
-// 7. Count scores above 50
-int countAbove50(int scores[], int size) {
-    int count = 0;
+// // 7. Count scores above 50
+// int countAbove50(int scores[], int size) {
+//     int count = 0;
 
-    for (int i = 0; i < size; i++) {
-        if (scores[i] > 50) {
-            count++;
-        }
-    }
+//     for (int i = 0; i < size; i++) {
+//         if (scores[i] > 50) {
+//             count++;
+//         }
+//     }
 
-    return count;
-}
+//     return count;
+// }
 
-// 8. Search for a particular score
-int searchScore(int scores[], int size, int target) {
-    for (int i = 0; i < size; i++) {
-        if (scores[i] == target) {
-            return i;
-        }
-    }
+// // 8. Search for a particular score
+// int searchScore(int scores[], int size, int target) {
+//     for (int i = 0; i < size; i++) {
+//         if (scores[i] == target) {
+//             return i;
+//         }
+//     }
 
-    return -1;
-}
- 
-// Main function
-int main() {
+//     return -1;
+// }
 
-    const int SIZE = 10;
-    int scores[SIZE];
-    int target;
+// // Main function
+// int main() {
 
-    inputScores(scores, SIZE);
+//     const int SIZE = 10;
+//     int scores[SIZE];
+//     int target;
 
-    displayScores(scores, SIZE);
+//     inputScores(scores, SIZE);
 
-    cout << "\nTotal Runs: "
-         << calculateTotal(scores, SIZE);
+//     displayScores(scores, SIZE);
 
-    cout << "\nBatting Average: "
-         << calculateAverage(scores, SIZE);
+//     cout << "\nTotal Runs: "
+//          << calculateTotal(scores, SIZE);
 
-    cout << "\nHighest Score: "
-         << findHighest(scores, SIZE);
+//     cout << "\nBatting Average: "
+//          << calculateAverage(scores, SIZE);
 
-    cout << "\nLowest Score: "
-         << findLowest(scores, SIZE);
+//     cout << "\nHighest Score: "
+//          << findHighest(scores, SIZE);
 
-    cout << "\nScores Above 50: "
-         << countAbove50(scores, SIZE);
+//     cout << "\nLowest Score: "
+//          << findLowest(scores, SIZE);
 
-    cout << "\nEnter score to search: ";
-    cin >> target;
+//     cout << "\nScores Above 50: "
+//          << countAbove50(scores, SIZE);
 
-    int result = searchScore(scores, SIZE, target);
+//     cout << "\nEnter score to search: ";
+//     cin >> target;
 
-    if (result != -1) {
-        cout << "Score found at Match "
-             << result + 1;
-    }
-    else {
-        cout << "Score not found!";
-    }
+//     int result = searchScore(scores, SIZE, target);
 
-    return 0;
-}
+//     if (result != -1) {
+//         cout << "Score found at Match "
+//              << result + 1;
+//     }
+//     else {
+//         cout << "Score not found!";
+//     }
 
-void inputScore(int scores[],int size){
-    for(int i=0;i<size;i++){
-        cout << "Enter scores of Match " << i+1 << ":";
-        cin >> scores[i];
-    }
-}
+//     return 0;
+// }
 
-void displayScore(int scores[],int size){
-    cout << "Following is score of All Matches: " << endl;
-    for(int i=0;i<size;i++){
-        cout << "Score of Match " << i+1 << ":";
-        cout << scores[i] << endl;
-    }
-}
+// void inputScore(int scores[],int size){
+//     for(int i=0;i<size;i++){
+//         cout << "Enter scores of Match " << i+1 << ":";
+//         cin >> scores[i];
+//     }
+// }
 
-int calculateTotal(int scores[],int size){
-    int total = 0;
-    for(int i=0;i<size;i++){
-       total+=scores[i];
-}
-return total;
-}
+// void displayScore(int scores[],int size){
+//     cout << "Following is score of All Matches: " << endl;
+//     for(int i=0;i<size;i++){
+//         cout << "Score of Match " << i+1 << ":";
+//         cout << scores[i] << endl;
+//     }
+// }
 
-double calculateAvg(int scores[],int size){
-    int total = calculateTotal(scores,size);
-    return static_cast<double> (total)/size;
-}
+// int calculateTotal(int scores[],int size){
+//     int total = 0;
+//     for(int i=0;i<size;i++){
+//        total+=scores[i];
+// }
+// return total;
+// }
 
-int findHighest(int scores[],int size){
-   int highest = scores[0];
-    for(int i=1;i<size;i++){
-        if(scores[i] > highest){
-             highest=scores[i];
-        }
-    }
-    return highest;
-}
+// double calculateAvg(int scores[],int size){
+//     int total = calculateTotal(scores,size);
+//     return static_cast<double> (total)/size;
+// }
 
-int findLowest(int scores[],int size){
-   int lowest = scores[0];
-    for(int i=1;i<size;i++){
-        if(scores[i] < lowest){
-            lowest=scores[i];
-        }
-    }
-    return lowest;
-}
+// int findHighest(int scores[],int size){
+//    int highest = scores[0];
+//     for(int i=1;i<size;i++){
+//         if(scores[i] > highest){
+//              highest=scores[i];
+//         }
+//     }
+//     return highest;
+// }
 
-int countAbove50(int scores[],int size){
-    int count=0;
-    for(int i=0; i<size;i++){
-        if(scores[i]>50){
-        count++;
-        }
-    }
-    return count;
-}
+// int findLowest(int scores[],int size){
+//    int lowest = scores[0];
+//     for(int i=1;i<size;i++){
+//         if(scores[i] < lowest){
+//             lowest=scores[i];
+//         }
+//     }
+//     return lowest;
+// }
 
-int searchScore(int scores[],int size,int target){
-    for(int i=0;i<size;i++){
-        if(scores[i]==target){
-            return i;
-        }
-    }
-    return -1;
-}
+// int countAbove50(int scores[],int size){
+//     int count=0;
+//     for(int i=0; i<size;i++){
+//         if(scores[i]>50){
+//         count++;
+//         }
+//     }
+//     return count;
+// }
 
-int main(){
-    const int SIZE = 10;
-    int scores[SIZE];
-    int target;
+// int searchScore(int scores[],int size,int target){
+//     for(int i=0;i<size;i++){
+//         if(scores[i]==target){
+//             return i;
+//         }
+//     }
+//     return -1;
+// }
 
-    inputScore(scores,SIZE);
-    displayScore(scores,SIZE);
+// int main(){
+//     const int SIZE = 10;
+//     int scores[SIZE];
+//     int target;
 
-    cout << "\nTotal Runs: " << calculateTotal(scores,SIZE);
-    cout << "\nBatting Average: " << calculateAvg(scores,SIZE);
-    cout << "\nHighest SCore: " << findHighest(scores,SIZE);
-    cout << "\nLowest SCore: " << findLowest(scores,SIZE);
-    cout << "\nScores Above 50: " << countAbove50(scores,SIZE);
+//     inputScore(scores,SIZE);
+//     displayScore(scores,SIZE);
 
-    cout << "\nEnter score of Match to Search: ";
-    cin >> target;
+//     cout << "\nTotal Runs: " << calculateTotal(scores,SIZE);
+//     cout << "\nBatting Average: " << calculateAvg(scores,SIZE);
+//     cout << "\nHighest SCore: " << findHighest(scores,SIZE);
+//     cout << "\nLowest SCore: " << findLowest(scores,SIZE);
+//     cout << "\nScores Above 50: " << countAbove50(scores,SIZE);
 
-    int result = searchScore(scores,SIZE,target);
+//     cout << "\nEnter score of Match to Search: ";
+//     cin >> target;
 
-    if(result!= -1){
-        cout << "Score Found at Match: " << result + 1;
-    }else{
-        cout << "Match not found";
-    }
+//     int result = searchScore(scores,SIZE,target);
 
-    return 0;
-}
+//     if(result!= -1){
+//         cout << "Score Found at Match: " << result + 1;
+//     }else{
+//         cout << "Match not found";
+//     }
+
+//     return 0;
+// }
 
 const int SIZE = 7;
 
@@ -1788,15 +1785,12 @@ void displayMenu(string items[], double prices[], int size)
 
     for (int i = 0; i < size; i++)
     {
-        cout << i + 1 << ". "
-             << items[i] << " - Rs. "
-             << prices[i] << endl;
+        cout << i + 1 << ". " << items[i] << " - Rs. "<< prices[i] << endl;
     }
 }
 
 // Function 2: Calculate Revenue for Each Item
-void calculateRevenue(int quantity[], double prices[],
-                      string items[], int size)
+void calculateRevenue(int quantity[], double prices[],string items[], int size)
 {
     cout << "REVENUE FOR EACH ITEM\n";
 
@@ -1804,14 +1798,12 @@ void calculateRevenue(int quantity[], double prices[],
     {
         double revenue = quantity[i] * prices[i];
 
-        cout << items[i] << " Revenue = Rs. "
-             << revenue << endl;
+        cout << items[i] << " Revenue = Rs. " << revenue << endl;
     }
 }
 
 // Function 3: Calculate Total Daily Sales
-double calculateTotalSales(int quantity[],
-                           double prices[], int size)
+double calculateTotalSales(int quantity[],double prices[], int size)
 {
     double total = 0;
 
@@ -1840,8 +1832,7 @@ int findBestSellingItem(int quantity[], int size)
 }
 
 // Function 5: Find Highest Revenue Item
-int findHighestRevenueItem(int quantity[],
-                           double prices[], int size)
+int findHighestRevenueItem(int quantity[],double prices[], int size)
 {
     int highest = 0;
 
@@ -1860,10 +1851,9 @@ int findHighestRevenueItem(int quantity[],
 
     return highest;
 }
-  
+
 // Function 6: Display Items Sold Fewer Than 10 Units
-void displayLowSellingItems(int quantity[],
-                            string items[], int size)
+void displayLowSellingItems(int quantity[],string items[], int size)
 {
     cout << "LOW SELLING ITEM\n";
 
@@ -1873,8 +1863,7 @@ void displayLowSellingItems(int quantity[],
     {
         if (quantity[i] < 10)
         {
-            cout << items[i] << " - "
-                 << quantity[i] << " units sold\n";
+            cout << items[i] << " - " << quantity[i] << " units sold\n";
 
             found = true;
         }
@@ -1896,14 +1885,12 @@ int main()
         "Sandwich",
         "Fries",
         "Drink",
-        "Cake"
-    };
+        "Cake"};
 
     int quantity[SIZE];
 
     double prices[SIZE] = {
-        500, 1000, 600, 350, 200, 100, 450
-    };
+        500, 1000, 600, 350, 200, 100, 450};
 
     // Display Menu
     displayMenu(items, prices, SIZE);
@@ -1922,11 +1909,10 @@ int main()
 
     // Total Daily Sales
     double total = calculateTotalSales(
-        quantity, prices, SIZE
-    );
+        quantity, prices, SIZE);
 
     cout << "\nTotal Daily Sales = Rs. "
-         << total << endl; 
+         << total << endl;
 
     // Best Selling Item
     int best = findBestSellingItem(quantity, SIZE);
@@ -1939,8 +1925,7 @@ int main()
 
     // Highest Revenue Item
     int highest = findHighestRevenueItem(
-        quantity, prices, SIZE
-    );
+        quantity, prices, SIZE);
 
     cout << "\nHighest Revenue Item: "
          << items[highest] << endl;
