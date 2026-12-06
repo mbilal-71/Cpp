@@ -1684,97 +1684,273 @@ using namespace std;
 //     return 0;
 // }
 
-void inputScore(int scores[],int size){
-    for(int i=0;i<size;i++){
-        cout << "Enter scores of Match " << i+1 << ":";
-        cin >> scores[i];
+// void inputScore(int scores[],int size){
+//     for(int i=0;i<size;i++){
+//         cout << "Enter scores of Match " << i+1 << ":";
+//         cin >> scores[i];
+//     }
+// }
+
+// void displayScore(int scores[],int size){
+//     cout << "Following is score of All Matches: " << endl;
+//     for(int i=0;i<size;i++){
+//         cout << "Score of Match " << i+1 << ":";
+//         cout << scores[i] << endl;
+//     }
+// }
+
+// int calculateTotal(int scores[],int size){
+//     int total = 0;
+//     for(int i=0;i<size;i++){
+//        total+=scores[i];
+// }
+// return total;
+// }
+
+// double calculateAvg(int scores[],int size){
+//     int total = calculateTotal(scores,size);
+//     return static_cast<double> (total)/size;
+// }
+
+// int findHighest(int scores[],int size){
+//    int highest = scores[0];
+//     for(int i=1;i<size;i++){
+//         if(scores[i] > highest){
+//              highest=scores[i];
+//         }
+//     }
+//     return highest;
+// }
+
+// int findLowest(int scores[],int size){
+//    int lowest = scores[0];
+//     for(int i=1;i<size;i++){
+//         if(scores[i] < lowest){
+//             lowest=scores[i];
+//         }
+//     }
+//     return lowest;
+// }
+
+// int countAbove50(int scores[],int size){
+//     int count=0;
+//     for(int i=0; i<size;i++){
+//         if(scores[i]>50){
+//         count++;
+//         }
+//     }
+//     return count;
+// }
+
+// int searchScore(int scores[],int size,int target){
+//     for(int i=0;i<size;i++){
+//         if(scores[i]==target){
+//             return i;
+//         }
+//     }
+//     return -1;
+// }
+
+// int main(){
+//     const int SIZE = 10;
+//     int scores[SIZE];
+//     int target;
+
+//     inputScore(scores,SIZE);
+//     displayScore(scores,SIZE);
+
+//     cout << "\nTotal Runs: " << calculateTotal(scores,SIZE);
+//     cout << "\nBatting Average: " << calculateAvg(scores,SIZE);
+//     cout << "\nHighest SCore: " << findHighest(scores,SIZE);
+//     cout << "\nLowest SCore: " << findLowest(scores,SIZE);
+//     cout << "\nScores Above 50: " << countAbove50(scores,SIZE);
+
+//     cout << "\nEnter score of Match to Search: ";
+//     cin >> target;
+
+//     int result = searchScore(scores,SIZE,target);
+
+//     if(result!= -1){
+//         cout << "Score Found at Match: " << result + 1;
+//     }else{
+//         cout << "Match not found";
+//     }
+
+//     return 0;
+// }
+
+const int SIZE = 7;
+
+// Function 1: Display Menu
+void displayMenu(string items[], double prices[], int size)
+{
+    cout << "\n========== RESTAURANT MENU ==========\n";
+
+    for (int i = 0; i < size; i++)
+    {
+        cout << i + 1 << ". "
+             << items[i] << " - Rs. "
+             << prices[i] << endl;
     }
 }
 
-void displayScore(int scores[],int size){
-    cout << "Following is score of All Matches: " << endl;
-    for(int i=0;i<size;i++){
-        cout << "Score of Match " << i+1 << ":";
-        cout << scores[i] << endl;
+// Function 2: Calculate Revenue for Each Item
+void calculateRevenue(int quantity[], double prices[],
+                      string items[], int size)
+{
+    cout << "\n======= REVENUE FOR EACH ITEM =======\n";
+
+    for (int i = 0; i < size; i++)
+    {
+        double revenue = quantity[i] * prices[i];
+
+        cout << items[i] << " Revenue = Rs. "
+             << revenue << endl;
     }
 }
 
-int calculateTotal(int scores[],int size){
-    int total = 0;
-    for(int i=0;i<size;i++){
-       total+=scores[i];
-}
-return total;
+// Function 3: Calculate Total Daily Sales
+double calculateTotalSales(int quantity[],
+                           double prices[], int size)
+{
+    double total = 0;
+
+    for (int i = 0; i < size; i++)
+    {
+        total += quantity[i] * prices[i];
+    }
+
+    return total;
 }
 
-double calculateAvg(int scores[],int size){
-    int total = calculateTotal(scores,size);
-    return static_cast<double> (total)/size;
-}
+// Function 4: Find Best Selling Item
+int findBestSellingItem(int quantity[], int size)
+{
+    int highest = 0;
 
-int findHighest(int scores[],int size){
-   int highest = scores[0];
-    for(int i=1;i<size;i++){
-        if(scores[i] > highest){
-             highest=scores[i];
+    for (int i = 1; i < size; i++)
+    {
+        if (quantity[i] > quantity[highest])
+        {
+            highest = i;
         }
     }
+
     return highest;
 }
 
-int findLowest(int scores[],int size){
-   int lowest = scores[0];
-    for(int i=1;i<size;i++){
-        if(scores[i] < lowest){
-            lowest=scores[i];
+// Function 5: Find Highest Revenue Item
+int findHighestRevenueItem(int quantity[],
+                           double prices[], int size)
+{
+    int highest = 0;
+
+    for (int i = 1; i < size; i++)
+    {
+        double currentRevenue = quantity[i] * prices[i];
+
+        double highestRevenue =
+            quantity[highest] * prices[highest];
+
+        if (currentRevenue > highestRevenue)
+        {
+            highest = i;
         }
     }
-    return lowest;
+
+    return highest;
 }
 
-int countAbove50(int scores[],int size){
-    int count=0;
-    for(int i=0; i<size;i++){
-        if(scores[i]>50){
-        count++;
+// Function 6: Display Items Sold Fewer Than 10 Units
+void displayLowSellingItems(int quantity[],
+                            string items[], int size)
+{
+    cout << "\n======= LOW SELLING ITEMS =======\n";
+
+    bool found = false;
+
+    for (int i = 0; i < size; i++)
+    {
+        if (quantity[i] < 10)
+        {
+            cout << items[i] << " - "
+                 << quantity[i] << " units sold\n";
+
+            found = true;
         }
     }
-    return count;
+
+    if (found == false)
+    {
+        cout << "No item sold fewer than 10 units.\n";
+    }
 }
 
-int searchScore(int scores[],int size,int target){
-    for(int i=0;i<size;i++){
-        if(scores[i]==target){
-            return i;
-        }
+// MAIN FUNCTION
+int main()
+{
+    string items[SIZE] = {
+        "Burger",
+        "Pizza",
+        "Pasta",
+        "Sandwich",
+        "Fries",
+        "Drink",
+        "Cake"
+    };
+
+    int quantity[SIZE];
+
+    double prices[SIZE] = {
+        500, 1000, 600, 350, 200, 100, 450
+    };
+
+    // Display Menu
+    displayMenu(items, prices, SIZE);
+
+    // Input Quantities
+    cout << "\nEnter quantity sold for each item:\n";
+
+    for (int i = 0; i < SIZE; i++)
+    {
+        cout << items[i] << ": ";
+        cin >> quantity[i];
     }
-    return -1;
-}
 
-int main(){
-    const int SIZE = 10;
-    int scores[SIZE];
-    int target;
+    // Revenue of Each Item
+    calculateRevenue(quantity, prices, items, SIZE);
 
-    inputScore(scores,SIZE);
-    displayScore(scores,SIZE);
+    // Total Daily Sales
+    double total = calculateTotalSales(
+        quantity, prices, SIZE
+    );
 
-    cout << "\nTotal Runs: " << calculateTotal(scores,SIZE);
-    cout << "\nBatting Average: " << calculateAvg(scores,SIZE);
-    cout << "\nHighest SCore: " << findHighest(scores,SIZE);
-    cout << "\nLowest SCore: " << findLowest(scores,SIZE);
-    cout << "\nScores Above 50: " << countAbove50(scores,SIZE);
+    cout << "\nTotal Daily Sales = Rs. "
+         << total << endl;
 
-    cout << "\nEnter score of Match to Search: ";
-    cin >> target;
+    // Best Selling Item
+    int best = findBestSellingItem(quantity, SIZE);
 
-    int result = searchScore(scores,SIZE,target);
+    cout << "\nBest Selling Item: "
+         << items[best] << endl;
 
-    if(result!= -1){
-        cout << "Score Found at Match: " << result + 1;
-    }else{
-        cout << "Match not found";
-    }
+    cout << "Quantity Sold: "
+         << quantity[best] << endl;
+
+    // Highest Revenue Item
+    int highest = findHighestRevenueItem(
+        quantity, prices, SIZE
+    );
+
+    cout << "\nHighest Revenue Item: "
+         << items[highest] << endl;
+
+    cout << "Revenue: Rs. "
+         << quantity[highest] * prices[highest]
+         << endl;
+
+    // Low Selling Items
+    displayLowSellingItems(quantity, items, SIZE);
 
     return 0;
 }
