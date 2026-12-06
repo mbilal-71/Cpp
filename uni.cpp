@@ -1776,166 +1776,204 @@ using namespace std;
 //     return 0;
 // }
 
-const int SIZE = 7;
+// const int SIZE = 7;
 
-// Function 1: Display Menu
-void displayMenu(string items[], double prices[], int size)
-{
-    cout << "RESTAURANT MENU:\n";
+// // Function 1: Display Menu
+// void displayMenu(string items[], double prices[], int size)
+// {
+//     cout << "RESTAURANT MENU:\n";
 
-    for (int i = 0; i < size; i++)
-    {
-        cout << i + 1 << ". " << items[i] << " - Rs. "<< prices[i] << endl;
+//     for (int i = 0; i < size; i++)
+//     {
+//         cout << i + 1 << ". " << items[i] << " - Rs. "<< prices[i] << endl;
+//     }
+// }
+
+// // Function 2: Calculate Revenue for Each Item
+// void calculateRevenue(int quantity[], double prices[],string items[], int size)
+// {
+//     cout << "REVENUE FOR EACH ITEM\n";
+
+//     for (int i = 0; i < size; i++)
+//     {
+//         double revenue = quantity[i] * prices[i];
+
+//         cout << items[i] << " Revenue = Rs. " << revenue << endl;
+//     }
+// }
+
+// // Function 3: Calculate Total Daily Sales
+// double calculateTotalSales(int quantity[],double prices[], int size)
+// {
+//     double total = 0;
+
+//     for (int i = 0; i < size; i++)
+//     {
+//         total += quantity[i] * prices[i];
+//     }
+
+//     return total;
+// }
+
+// // Function 4: Find Best Selling Item
+// int findBestSellingItem(int quantity[], int size)
+// {
+//     int highest = 0;
+
+//     for (int i = 1; i < size; i++)
+//     {
+//         if (quantity[i] > quantity[highest])
+//         {
+//             highest = i;
+//         }
+//     }
+
+//     return highest;
+// }
+
+// // Function 5: Find Highest Revenue Item
+// int findHighestRevenueItem(int quantity[],double prices[], int size)
+// {
+//     int highest = 0;
+
+//     for (int i = 1; i < size; i++)
+//     {
+//         double currentRevenue = quantity[i] * prices[i];
+
+//         double highestRevenue =
+//             quantity[highest] * prices[highest];
+
+//         if (currentRevenue > highestRevenue)
+//         {
+//             highest = i;
+//         }
+//     }
+
+//     return highest;
+// }
+
+// Function 6: Display Items Sold Fewer Than 10 Units
+// void displayLowSellingItems(int quantity[],string items[], int size)
+// {
+//     cout << "LOW SELLING ITEM\n";
+
+//     bool found = false;
+
+//     for (int i = 0; i < size; i++)
+//     {
+//         if (quantity[i] < 10)
+//         {
+//             cout << items[i] << " - " << quantity[i] << " units sold\n";
+
+//             found = true;
+//         }
+//     }
+
+//     if (found == false)
+//     {
+//         cout << "No item sold fewer than 10 units.\n";
+//     }
+// }
+
+// // MAIN FUNCTION
+// int main()
+// {
+//     string items[SIZE] = {
+//         "Burger",
+//         "Pizza",
+//         "Pasta",
+//         "Sandwich",
+//         "Fries",
+//         "Drink",
+//         "Cake"};
+
+//     int quantity[SIZE];
+
+//     double prices[SIZE] = {
+//         500, 1000, 600, 350, 200, 100, 450};
+
+//     // Display Menu
+//     displayMenu(items, prices, SIZE);
+
+//     // Input Quantities
+//     cout << "\nEnter quantity sold for each item:\n";
+
+//     for (int i = 0; i < SIZE; i++)
+//     {
+//         cout << items[i] << ": ";
+//         cin >> quantity[i];
+//     }
+
+//     // Revenue of Each Item
+//     calculateRevenue(quantity, prices, items, SIZE);
+
+//     // Total Daily Sales
+//     double total = calculateTotalSales(quantity, prices, SIZE);
+
+//     cout << "\nTotal Daily Sales = Rs. "<< total << endl;
+
+//     // Best Selling Item
+//     int best = findBestSellingItem(quantity, SIZE);
+
+//     cout << "\nBest Selling Item: " << items[best] << endl;
+
+//     cout << "Quantity Sold: " << quantity[best] << endl;
+
+//     // Highest Revenue Item
+//     int highest = findHighestRevenueItem(quantity, prices, SIZE);
+
+//     cout << "\nHighest Revenue Item: " << items[highest] << endl;
+
+//     cout << "Revenue: Rs. " << quantity[highest] * prices[highest] << endl;
+
+//     // Low Selling Items
+//     displayLowSellingItems(quantity, items, SIZE);
+
+//     return 0;
+// }
+
+const int SIZE = 4;
+
+void displayMenu(string items[],double prices[],int size){
+    cout << "========== RESTAURANT MENU ==========\n";
+    for(int i=0;i<size;i++){
+        cout << i+1 << "." << items[i] << "- Rs. " << prices[i] << endl;
     }
 }
 
-// Function 2: Calculate Revenue for Each Item
-void calculateRevenue(int quantity[], double prices[],string items[], int size)
-{
-    cout << "REVENUE FOR EACH ITEM\n";
-
-    for (int i = 0; i < size; i++)
-    {
+void displayQuantity(string items[],double prices[],int quantity[],int size){
+    cout << "========== Revenue for each Item ==========\n";
+    for(int i=0;i<size;i++){
         double revenue = quantity[i] * prices[i];
-
-        cout << items[i] << " Revenue = Rs. " << revenue << endl;
+        cout << items[i] << " Revenue is -  " << revenue << endl;
     }
 }
 
-// Function 3: Calculate Total Daily Sales
-double calculateTotalSales(int quantity[],double prices[], int size)
-{
-    double total = 0;
-
-    for (int i = 0; i < size; i++)
-    {
-        total += quantity[i] * prices[i];
+int calculateTotalRevenue(double prices[],int quantity[], int size){
+    double total =0;
+    for(int i=0;i<size;i++){
+      total+= quantity[i] * prices[i];
+        
     }
-
     return total;
 }
 
-// Function 4: Find Best Selling Item
-int findBestSellingItem(int quantity[], int size)
-{
-    int highest = 0;
+int main(){
 
-    for (int i = 1; i < size; i++)
-    {
-        if (quantity[i] > quantity[highest])
-        {
-            highest = i;
-        }
-    }
+string items[SIZE] = {"Burger","Pizza","Pasta","Cake"};
+int quantity[SIZE]; 
+double prices[SIZE]={250,1000,500,400};
 
-    return highest;
+displayMenu(items,prices,SIZE);
+cout << "Enter quantity of each item: " << endl;
+for(int i=0;i<SIZE;i++){
+    cout << items[i] << " - ";
+    cin >> quantity[i];
 }
+displayQuantity(items,prices,quantity,SIZE);
 
-// Function 5: Find Highest Revenue Item
-int findHighestRevenueItem(int quantity[],double prices[], int size)
-{
-    int highest = 0;
+int total = calculateTotalRevenue(prices,quantity,SIZE);
+cout << "Total daily revenue is: " << total;
 
-    for (int i = 1; i < size; i++)
-    {
-        double currentRevenue = quantity[i] * prices[i];
-
-        double highestRevenue =
-            quantity[highest] * prices[highest];
-
-        if (currentRevenue > highestRevenue)
-        {
-            highest = i;
-        }
-    }
-
-    return highest;
-}
-
-// Function 6: Display Items Sold Fewer Than 10 Units
-void displayLowSellingItems(int quantity[],string items[], int size)
-{
-    cout << "LOW SELLING ITEM\n";
-
-    bool found = false;
-
-    for (int i = 0; i < size; i++)
-    {
-        if (quantity[i] < 10)
-        {
-            cout << items[i] << " - " << quantity[i] << " units sold\n";
-
-            found = true;
-        }
-    }
-
-    if (found == false)
-    {
-        cout << "No item sold fewer than 10 units.\n";
-    }
-}
-
-// MAIN FUNCTION
-int main()
-{
-    string items[SIZE] = {
-        "Burger",
-        "Pizza",
-        "Pasta",
-        "Sandwich",
-        "Fries",
-        "Drink",
-        "Cake"};
-
-    int quantity[SIZE];
-
-    double prices[SIZE] = {
-        500, 1000, 600, 350, 200, 100, 450};
-
-    // Display Menu
-    displayMenu(items, prices, SIZE);
-
-    // Input Quantities
-    cout << "\nEnter quantity sold for each item:\n";
-
-    for (int i = 0; i < SIZE; i++)
-    {
-        cout << items[i] << ": ";
-        cin >> quantity[i];
-    }
-
-    // Revenue of Each Item
-    calculateRevenue(quantity, prices, items, SIZE);
-
-    // Total Daily Sales
-    double total = calculateTotalSales(
-        quantity, prices, SIZE);
-
-    cout << "\nTotal Daily Sales = Rs. "
-         << total << endl;
-
-    // Best Selling Item
-    int best = findBestSellingItem(quantity, SIZE);
-
-    cout << "\nBest Selling Item: "
-         << items[best] << endl;
-
-    cout << "Quantity Sold: "
-         << quantity[best] << endl;
-
-    // Highest Revenue Item
-    int highest = findHighestRevenueItem(
-        quantity, prices, SIZE);
-
-    cout << "\nHighest Revenue Item: "
-         << items[highest] << endl;
-
-    cout << "Revenue: Rs. "
-         << quantity[highest] * prices[highest]
-         << endl;
-
-    // Low Selling Items
-    displayLowSellingItems(quantity, items, SIZE);
-
-    return 0;
+return 0;
 }
