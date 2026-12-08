@@ -1932,98 +1932,98 @@ using namespace std;
 //     return 0;
 // }
 
-const int SIZE = 4;
+// const int SIZE = 4;
 
-void displayMenu(string items[],double prices[],int size){
-    cout << "========== RESTAURANT MENU ==========\n";
-    for(int i=0;i<size;i++){
-        cout << i+1 << "." << items[i] << "- Rs. " << prices[i] << endl;
-    }
-}
+// void displayMenu(string items[],double prices[],int size){
+//     cout << "========== RESTAURANT MENU ==========\n";
+//     for(int i=0;i<size;i++){
+//         cout << i+1 << "." << items[i] << "- Rs. " << prices[i] << endl;
+//     }
+// }
 
-void displayQuantity(string items[],double prices[],int quantity[],int size){
-    cout << "========== Revenue for each Item ==========\n";
-    for(int i=0;i<size;i++){
-        double revenue = quantity[i] * prices[i];
-        cout << items[i] << " Revenue is -  " << revenue << endl;
-    }
-}
+// void displayQuantity(string items[],double prices[],int quantity[],int size){
+//     cout << "========== Revenue for each Item ==========\n";
+//     for(int i=0;i<size;i++){
+//         double revenue = quantity[i] * prices[i];
+//         cout << items[i] << " Revenue is -  " << revenue << endl;
+//     }
+// }
 
-int calculateTotalRevenue(double prices[],int quantity[], int size){
-    double total =0;
-    for(int i=0;i<size;i++){
-      total+= quantity[i] * prices[i];
+// int calculateTotalRevenue(double prices[],int quantity[], int size){
+//     double total =0;
+//     for(int i=0;i<size;i++){
+//       total+= quantity[i] * prices[i];
         
-    }
-    return total;
-}
+//     }
+//     return total;
+// }
 
-int bestSellingItem(int quantity[],int size){
-    int highest = 0;
-    for(int i=1;i<size;i++){
-        if(quantity[i]>quantity[highest]){
-            highest = i;
-        }
-    }
-    return highest;
-}
+// int bestSellingItem(int quantity[],int size){
+//     int highest = 0;
+//     for(int i=1;i<size;i++){
+//         if(quantity[i]>quantity[highest]){
+//             highest = i;
+//         }
+//     }
+//     return highest;
+// }
 
-int highestRevenueItem(double prices[],int quantity[],int size){
-    int highest = 0;
-    for(int i=1;i<size;i++){
-        double currentRevenue = prices[i]*quantity[i];
-        double highestRevenue = prices[highest]*quantity[highest];
-        if(currentRevenue>highestRevenue){
-            highest = i;
-        }
-    }
-    return highest;
-}
+// int highestRevenueItem(double prices[],int quantity[],int size){
+//     int highest = 0;
+//     for(int i=1;i<size;i++){
+//         double currentRevenue = prices[i]*quantity[i];
+//         double highestRevenue = prices[highest]*quantity[highest];
+//         if(currentRevenue>highestRevenue){
+//             highest = i;
+//         }
+//     }
+//     return highest;
+// }
 
-void fewthan10(string items[],double prices[],int quantity[],int size){
-    bool found = false;
-    for(int i=0;i<size;i++){
-        if(quantity[i]<10){
-            cout << items[i] << " - " << quantity[i] << " Units Sold\n";
-            found=true;
+// void fewthan10(string items[],double prices[],int quantity[],int size){
+//     bool found = false;
+//     for(int i=0;i<size;i++){
+//         if(quantity[i]<10){
+//             cout << items[i] << " - " << quantity[i] << " Units Sold\n";
+//             found=true;
 
-        }
-    }
-    if(found==false){
-        cout << "Item not found less than 10";
-    }
-}
-
-
-int main(){
-
-string items[SIZE] = {"Burger","Pizza","Pasta","Cake"};
-int quantity[SIZE]; 
-double prices[SIZE]={250,1000,500,400};
-
-displayMenu(items,prices,SIZE);
-cout << "Enter quantity of each item: " << endl;
-for(int i=0;i<SIZE;i++){
-    cout << items[i] << " - ";
-    cin >> quantity[i];
-}
-
-displayQuantity(items,prices,quantity,SIZE);
-
-int total = calculateTotalRevenue(prices,quantity,SIZE);
-cout << "Total daily revenue is: " << total;
-
-int best = bestSellingItem(quantity,SIZE);
-cout << "\nBest Selling item is: " << items[best];
-cout << "\nQuantity Sold: " << quantity[best];
-
-int highest = highestRevenueItem(prices,quantity,SIZE);
-cout << "\nHighest Revenue item is: " << items[highest];
-cout << "\nRevenue of highest item is: " << prices[highest] * quantity[highest] <<endl;
-
-fewthan10(items,prices,quantity,SIZE);
+//         }
+//     }
+//     if(found==false){
+//         cout << "Item not found less than 10";
+//     }
+// }
 
 
+// int main(){
 
-return 0;
-}
+// string items[SIZE] = {"Burger","Pizza","Pasta","Cake"};
+// int quantity[SIZE]; 
+// double prices[SIZE]={250,1000,500,400};
+
+// displayMenu(items,prices,SIZE);
+// cout << "Enter quantity of each item: " << endl;
+// for(int i=0;i<SIZE;i++){
+//     cout << items[i] << " - ";
+//     cin >> quantity[i];
+// }
+
+// displayQuantity(items,prices,quantity,SIZE);
+
+// int total = calculateTotalRevenue(prices,quantity,SIZE);
+// cout << "Total daily revenue is: " << total;
+
+// int best = bestSellingItem(quantity,SIZE);
+// cout << "\nBest Selling item is: " << items[best];
+// cout << "\nQuantity Sold: " << quantity[best];
+
+// int highest = highestRevenueItem(prices,quantity,SIZE);
+// cout << "\nHighest Revenue item is: " << items[highest];
+// cout << "\nRevenue of highest item is: " << prices[highest] * quantity[highest] <<endl;
+
+// fewthan10(items,prices,quantity,SIZE);
+
+
+
+// return 0;
+// }
