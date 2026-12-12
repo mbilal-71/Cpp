@@ -2024,6 +2024,69 @@ using namespace std;
 // fewthan10(items,prices,quantity,SIZE);
 
 
-
 // return 0;
 // }
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int marks[3][4];
+
+    // Input marks
+    for (int r = 0; r < 3; r++)
+    {
+        for (int c = 0; c < 4; c++)
+        {
+            do
+            {
+                cout << "Enter marks for Student "
+                     << r + 1 << ", Subject " << c + 1 << ": ";
+                cin >> marks[r][c];
+
+                if (marks[r][c] < 0 || marks[r][c] > 100)
+                    cout << "Invalid marks! Enter 0-100.\n";
+
+            } while (marks[r][c] < 0 || marks[r][c] > 100);
+        }
+    }
+
+    // Display grid
+    cout << "\nMarks Grid:\n";
+
+    for (int r = 0; r < 3; r++)
+    {
+        for (int c = 0; c < 4; c++)
+        {
+            cout << marks[r][c] << "\t";
+        }
+        cout << endl;
+    }
+
+    // Calculate total and average
+    for (int r = 0; r < 3; r++)
+    {
+        int total = 0;
+
+        for (int c = 0; c < 4; c++)
+        {
+            total += marks[r][c];
+        }
+
+        double average = total / 4.0;
+
+        cout << "\nStudent " << r + 1;
+        cout << "\nTotal: " << total;
+        cout << "\nAverage: " << average;
+
+        if (average >= 50)
+            cout << "\nResult: Pass";
+        else
+            cout << "\nResult: Needs practice";
+
+        cout << endl;
+    }
+
+    return 0;
+}
