@@ -2090,81 +2090,138 @@ using namespace std;
 // }
 
 
+// int main()
+// {
+//     int sales[3][4];
+
+//     // Input sales
+//     for (int r = 0; r < 3; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             do
+//             {
+//                 cout << "Enter Item " << r + 1
+//                      << ", Day " << c + 1 << ": ";
+
+//                 cin >> sales[r][c];
+
+//                 if (sales[r][c] < 0)
+//                     cout << "Enter non-negative quantity!\n";
+
+//             } while (sales[r][c] < 0);
+//         }
+//     }
+
+//     // Display grid
+//     cout << "\nSales Grid:\n";
+
+//     for (int r = 0; r < 3; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             cout << sales[r][c] << "\t";
+//         }
+//         cout << endl;
+//     }
+
+//     int grandTotal1 = 0;
+
+//     // Total of each item
+//     cout << "\nItem Totals:\n";
+
+//     for (int r = 0; r < 3; r++)
+//     {
+//         int total = 0;
+
+//         for (int c = 0; c < 4; c++)
+//         {
+//             total += sales[r][c];
+//         }
+
+//         cout << "Item " << r + 1 << ": " << total << endl;
+
+//         grandTotal1 += total;
+//     }
+
+//     // Total of each day
+//     int grandTotal2 = 0;
+
+//     cout << "\nDay Totals:\n";
+
+//     for (int c = 0; c < 4; c++)
+//     {
+//         int total = 0;
+
+//         for (int r = 0; r < 3; r++)
+//         {
+//             total += sales[r][c];
+//         }
+
+//         cout << "Day " << c + 1 << ": " << total << endl;
+
+//         grandTotal2 += total;
+//     }
+
+//     cout << "\nGrand Total (Items): " << grandTotal1;
+//     cout << "\nGrand Total (Days): " << grandTotal2;
+
+//     return 0;
+// }
+
 int main()
 {
-    int sales[3][4];
+    int readings[2][4];
 
-    // Input sales
-    for (int r = 0; r < 3; r++)
+    // Input temperatures
+    for (int r = 0; r < 2; r++)
     {
         for (int c = 0; c < 4; c++)
         {
-            do
+            cout << "Enter temperature for Station "
+                 << r + 1 << ", Time Slot " << c + 1 << ": ";
+
+            cin >> readings[r][c];
+        }
+    }
+
+    // Initialize minimum and maximum
+    int minimum = readings[0][0];
+    int maximum = readings[0][0];
+
+    int minRow = 0, minCol = 0;
+    int maxRow = 0, maxCol = 0;
+
+    // Find minimum and maximum
+    for (int r = 0; r < 2; r++)
+    {
+        for (int c = 0; c < 4; c++)
+        {
+            if (readings[r][c] < minimum)
             {
-                cout << "Enter Item " << r + 1
-                     << ", Day " << c + 1 << ": ";
+                minimum = readings[r][c];
 
-                cin >> sales[r][c];
+                minRow = r;
+                minCol = c;
+            }
 
-                if (sales[r][c] < 0)
-                    cout << "Enter non-negative quantity!\n";
+            if (readings[r][c] > maximum)
+            {
+                maximum = readings[r][c];
 
-            } while (sales[r][c] < 0);
+                maxRow = r;
+                maxCol = c;
+            }
         }
     }
 
-    // Display grid
-    cout << "\nSales Grid:\n";
+    cout << "\nMinimum Temperature: " << minimum;
+    cout << "\nStation: " << minRow + 1;
+    cout << "\nTime Slot: " << minCol + 1;
 
-    for (int r = 0; r < 3; r++)
-    {
-        for (int c = 0; c < 4; c++)
-        {
-            cout << sales[r][c] << "\t";
-        }
-        cout << endl;
-    }
-
-    int grandTotal1 = 0;
-
-    // Total of each item
-    cout << "\nItem Totals:\n";
-
-    for (int r = 0; r < 3; r++)
-    {
-        int total = 0;
-
-        for (int c = 0; c < 4; c++)
-        {
-            total += sales[r][c];
-        }
-
-        cout << "Item " << r + 1 << ": " << total << endl;
-
-        grandTotal1 += total;
-    }
-
-    // Total of each day
-    int grandTotal2 = 0;
-
-    cout << "\nDay Totals:\n";
-
-    for (int c = 0; c < 4; c++)
-    {
-        int total = 0;
-
-        for (int r = 0; r < 3; r++)
-        {
-            total += sales[r][c];
-        }
-
-        cout << "Day " << c + 1 << ": " << total << endl;
-
-        grandTotal2 += total;
-    }
-
-    cout << "\nGrand Total (Items): " << grandTotal1;
-    cout << "\nGrand Total (Days): " << grandTotal2;
+    cout << "\n\nMaximum Temperature: " << maximum;
+    cout << "\nStation: " << maxRow + 1;
+    cout << "\nTime Slot: " << maxCol + 1;
 
     return 0;
 }
