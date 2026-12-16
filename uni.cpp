@@ -2169,59 +2169,70 @@ using namespace std;
 //     return 0;
 // }
 
-int main()
-{
-    int readings[2][4];
+// int main()
+// {
+//     int readings[2][4];
 
-    // Input temperatures
-    for (int r = 0; r < 2; r++)
-    {
-        for (int c = 0; c < 4; c++)
-        {
-            cout << "Enter temperature for Station "
-                 << r + 1 << ", Time Slot " << c + 1 << ": ";
+//     // Input temperatures
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             cout << "Enter temperature for Station "
+//                  << r + 1 << ", Time Slot " << c + 1 << ": ";
 
-            cin >> readings[r][c];
+//             cin >> readings[r][c];
+//         }
+//     }
+
+//     // Initialize minimum and maximum
+//     int minimum = readings[0][0];
+//     int maximum = readings[0][0];
+
+//     int minRow = 0, minCol = 0;
+//     int maxRow = 0, maxCol = 0;
+
+//     // Find minimum and maximum
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             if (readings[r][c] < minimum)
+//             {
+//                 minimum = readings[r][c];
+
+//                 minRow = r;
+//                 minCol = c;
+//             }
+
+//             if (readings[r][c] > maximum)
+//             {
+//                 maximum = readings[r][c];
+
+//                 maxRow = r;
+//                 maxCol = c;
+//             }
+//         }
+//     }
+
+//     cout << "\nMinimum Temperature: " << minimum;
+//     cout << "\nStation: " << minRow + 1;
+//     cout << "\nTime Slot: " << minCol + 1;
+
+//     cout << "\n\nMaximum Temperature: " << maximum;
+//     cout << "\nStation: " << maxRow + 1;
+//     cout << "\nTime Slot: " << maxCol + 1;
+
+//     return 0;
+// }
+
+int main() {
+    int seats[2][3] = {{1, 2, 3}, {4, 5, 6}};
+    for (int r = 0; r < 2; r++) {
+        for (int c = 0; c < 3; c++) {
+            cout << seats[r][c] << " ";
         }
+        cout << "\n";
     }
-
-    // Initialize minimum and maximum
-    int minimum = readings[0][0];
-    int maximum = readings[0][0];
-
-    int minRow = 0, minCol = 0;
-    int maxRow = 0, maxCol = 0;
-
-    // Find minimum and maximum
-    for (int r = 0; r < 2; r++)
-    {
-        for (int c = 0; c < 4; c++)
-        {
-            if (readings[r][c] < minimum)
-            {
-                minimum = readings[r][c];
-
-                minRow = r;
-                minCol = c;
-            }
-
-            if (readings[r][c] > maximum)
-            {
-                maximum = readings[r][c];
-
-                maxRow = r;
-                maxCol = c;
-            }
-        }
-    }
-
-    cout << "\nMinimum Temperature: " << minimum;
-    cout << "\nStation: " << minRow + 1;
-    cout << "\nTime Slot: " << minCol + 1;
-
-    cout << "\n\nMaximum Temperature: " << maximum;
-    cout << "\nStation: " << maxRow + 1;
-    cout << "\nTime Slot: " << maxCol + 1;
-
     return 0;
 }
