@@ -2226,13 +2226,36 @@ using namespace std;
 //     return 0;
 // }
 
+// int main() {
+//     int seats[2][3] = {{1, 2, 3}, {4, 5, 6}};
+//     for (int r = 0; r < 2; r++) {
+//         for (int c = 0; c < 3; c++) {
+//             cout << seats[r][c] << " ";
+//         }
+//         cout << "\n";
+//     }
+//     return 0;
+// }
+
 int main() {
-    int seats[2][3] = {{1, 2, 3}, {4, 5, 6}};
-    for (int r = 0; r < 2; r++) {
-        for (int c = 0; c < 3; c++) {
-            cout << seats[r][c] << " ";
+    int values[2][3];
+    int total = 0;
+    cout << "Enter 6 Values: ";
+    for(int r=0;r<2;r++){
+        for(int c=0;c<3;c++){
+            cin >> values[r][c];
         }
-        cout << "\n";
     }
+    cout << "Grid\n";
+    for(int r=0;r<2;r++){
+        for(int c=0;c<3;c++){
+            cout << values[r][c] << " ";
+            total += values[r][c];
+        }
+        cout << endl;
+    }
+    cout << "Total is: "<< total;
     return 0;
+
 }
+
