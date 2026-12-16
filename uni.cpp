@@ -2259,21 +2259,99 @@ using namespace std;
 
 // }
 
-int main() {
-    int marks[2][3] = {{60, 70, 80}, {50, 65, 90}};
-    for (int r = 0; r < 2; r++) {
-        int rowTotal = 0;
-        for (int c = 0; c < 3; c++) {
-            rowTotal += marks[r][c];
+// int main() {
+//     int marks[2][3] = {{60, 70, 80}, {50, 65, 90}};
+//     for (int r = 0; r < 2; r++) {
+//         int rowTotal = 0;
+//         for (int c = 0; c < 3; c++) {
+//             rowTotal += marks[r][c];
+//         }
+//         cout << "Student " << r + 1 << ": " << rowTotal << "\n";
+//     } 
+//     for (int c = 0; c < 3; c++) {
+//         int columnTotal = 0;
+//         for (int r = 0; r < 2; r++) {
+//             columnTotal += marks[r][c];
+//         }
+//         cout << "Subject " << c + 1 << ": " << columnTotal << "\n";
+//     }
+//     return 0;
+// }
+
+// int main() {
+//     int original[2][3] = {{1, 2, 3}, {4, 5, 6}};
+//     int transposed[3][2];
+//     for (int r = 0; r < 2; r++) {
+//         for (int c = 0; c < 3; c++) {
+//             transposed[c][r] = original[r][c];
+//         }
+//     }
+//     cout << "Transpose:\n";
+//     for (int r = 0; r < 3; r++) {
+//         for (int c = 0; c < 2; c++) {
+//             cout << transposed[r][c] << " ";
+//         }
+//         cout << "\n";
+//     }
+//     return 0;
+// }
+
+int main ()
+{
+    int marks [3][4];
+    // Input marks
+    for (int r = 0; r < 3; r++)
+    {
+        for (int c = 0; c < 4; c++)
+        {
+            do
+            {
+                cout << "Enter marks for Student "
+                     << r + 1 << ", Subject " << c + 1 << ": ";
+                cin >> marks[r][c];
+
+                if (marks[r][c] < 0 || marks[r][c] > 100)
+                    cout << "Invalid marks! Enter 0-100.\n";
+
+            } while (marks[r][c] < 0 || marks[r][c] > 100);
         }
-        cout << "Student " << r + 1 << ": " << rowTotal << "\n";
-    } 
-    for (int c = 0; c < 3; c++) {
-        int columnTotal = 0;
-        for (int r = 0; r < 2; r++) {
-            columnTotal += marks[r][c];
+    }
+
+    // Display grid
+    cout << "\nMarks Grid:\n";
+
+    for (int r = 0; r < 3; r++)
+    {
+        for (int c = 0; c < 4; c++)
+        {
+            cout << marks[r][c] << "\t";
         }
-        cout << "Subject " << c + 1 << ": " << columnTotal << "\n";
+        cout << endl;
+    }
+
+    // Calculate total and average
+    for (int r = 0; r < 3; r++)
+    {
+        int total = 0;
+
+        for (int c = 0; c < 4; c++)
+        {
+            total += marks[r][c];
+        }
+
+        double average = total / 4.0;
+
+        cout << "\nStudent " << r + 1;
+        cout << "\nTotal: " << total;
+        cout << "\nAverage: " << average;
+
+        if (average >= 50)
+            cout << "\nResult: Pass";
+        else
+            cout << "\nResult: Needs practice";
+
+        cout << endl;
     }
     return 0;
 }
+
