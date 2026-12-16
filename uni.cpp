@@ -2237,25 +2237,43 @@ using namespace std;
 //     return 0;
 // }
 
+// int main() {
+//     int values[2][3];
+//     int total = 0;
+//     cout << "Enter 6 Values: ";
+//     for(int r=0;r<2;r++){
+//         for(int c=0;c<3;c++){
+//             cin >> values[r][c];
+//         }
+//     }
+//     cout << "Grid\n";
+//     for(int r=0;r<2;r++){
+//         for(int c=0;c<3;c++){
+//             cout << values[r][c] << " ";
+//             total += values[r][c];
+//         }
+//         cout << endl;
+//     }
+//     cout << "Total is: "<< total;
+//     return 0;
+
+// }
+
 int main() {
-    int values[2][3];
-    int total = 0;
-    cout << "Enter 6 Values: ";
-    for(int r=0;r<2;r++){
-        for(int c=0;c<3;c++){
-            cin >> values[r][c];
+    int marks[2][3] = {{60, 70, 80}, {50, 65, 90}};
+    for (int r = 0; r < 2; r++) {
+        int rowTotal = 0;
+        for (int c = 0; c < 3; c++) {
+            rowTotal += marks[r][c];
         }
-    }
-    cout << "Grid\n";
-    for(int r=0;r<2;r++){
-        for(int c=0;c<3;c++){
-            cout << values[r][c] << " ";
-            total += values[r][c];
+        cout << "Student " << r + 1 << ": " << rowTotal << "\n";
+    } 
+    for (int c = 0; c < 3; c++) {
+        int columnTotal = 0;
+        for (int r = 0; r < 2; r++) {
+            columnTotal += marks[r][c];
         }
-        cout << endl;
+        cout << "Subject " << c + 1 << ": " << columnTotal << "\n";
     }
-    cout << "Total is: "<< total;
     return 0;
-
 }
-
