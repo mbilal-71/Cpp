@@ -2296,62 +2296,143 @@ using namespace std;
 //     return 0;
 // }
 
-int main ()
+// int main ()
+// {
+//     int marks [3][4];
+//     // Input marks
+//     for (int r = 0; r < 3; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             do
+//             {
+//                 cout << "Enter marks for Student "
+//                      << r + 1 << ", Subject " << c + 1 << ": ";
+//                 cin >> marks[r][c];
+
+//                 if (marks[r][c] < 0 || marks[r][c] > 100)
+//                     cout << "Invalid marks! Enter 0-100.\n";
+
+//             } while (marks[r][c] < 0 || marks[r][c] > 100);
+//         }
+//     }
+
+//     // Display grid
+//     cout << "\nMarks Grid:\n";
+
+//     for (int r = 0; r < 3; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             cout << marks[r][c] << "\t";
+//         }
+//         cout << endl;
+//     }
+
+//     // Calculate total and average
+//     for (int r = 0; r < 3; r++)
+//     {
+//         int total = 0;
+
+//         for (int c = 0; c < 4; c++)
+//         {
+//             total += marks[r][c];
+//         }
+
+//         double average = total / 4.0;
+
+//         cout << "\nStudent " << r + 1;
+//         cout << "\nTotal: " << total;
+//         cout << "\nAverage: " << average;
+
+//         if (average >= 50)
+//             cout << "\nResult: Pass";
+//         else
+//             cout << "\nResult: Needs practice";
+
+//         cout << endl;
+//     }
+//     return 0;
+// }
+
+
+int main()
 {
-    int marks [3][4];
-    // Input marks
+    int sales[3][4];
+
+    // Input sales
     for (int r = 0; r < 3; r++)
     {
         for (int c = 0; c < 4; c++)
         {
             do
             {
-                cout << "Enter marks for Student "
-                     << r + 1 << ", Subject " << c + 1 << ": ";
-                cin >> marks[r][c];
+                cout << "Enter Item " << r + 1
+                     << ", Day " << c + 1 << ": ";
 
-                if (marks[r][c] < 0 || marks[r][c] > 100)
-                    cout << "Invalid marks! Enter 0-100.\n";
+                cin >> sales[r][c];
 
-            } while (marks[r][c] < 0 || marks[r][c] > 100);
+                if (sales[r][c] < 0)
+                    cout << "Enter non-negative quantity!\n";
+
+            } while (sales[r][c] < 0);
         }
     }
 
     // Display grid
-    cout << "\nMarks Grid:\n";
+    cout << "\nSales Grid:\n";
 
     for (int r = 0; r < 3; r++)
     {
         for (int c = 0; c < 4; c++)
         {
-            cout << marks[r][c] << "\t";
+            cout << sales[r][c] << "\t";
         }
         cout << endl;
     }
 
-    // Calculate total and average
+    int grandTotal1 = 0;
+
+    // Total of each item
+    cout << "\nItem Totals:\n";
+
     for (int r = 0; r < 3; r++)
     {
         int total = 0;
 
         for (int c = 0; c < 4; c++)
         {
-            total += marks[r][c];
+            total += sales[r][c];
         }
 
-        double average = total / 4.0;
+        cout << "Item " << r + 1 << ": " << total << endl;
 
-        cout << "\nStudent " << r + 1;
-        cout << "\nTotal: " << total;
-        cout << "\nAverage: " << average;
-
-        if (average >= 50)
-            cout << "\nResult: Pass";
-        else
-            cout << "\nResult: Needs practice";
-
-        cout << endl;
+        grandTotal1 += total;
     }
+
+    // Total of each day
+    int grandTotal2 = 0;
+
+    cout << "\nDay Totals:\n";
+
+    for (int c = 0; c < 4; c++)
+    {
+        int total = 0;
+
+        for (int r = 0; r < 3; r++)
+        {
+            total += sales[r][c];
+        }
+
+        cout << "Day " << c + 1 << ": " << total << endl;
+
+        grandTotal2 += total;
+    }
+
+    cout << "\nGrand Total (Items): " << grandTotal1;
+    cout << "\nGrand Total (Days): " << grandTotal2;
+
     return 0;
 }
+
 
