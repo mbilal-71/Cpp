@@ -2436,57 +2436,114 @@ using namespace std;
 // }
 
 
+// int main()
+// {
+//     int books[3][4];
+//     int target;
+//     int count = 0;
+
+//     // Input book codes
+//     for (int r = 0; r < 3; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             do
+//             {
+//                 cout << "Enter book code for Shelf "
+//                      << r + 1 << ", Position " << c + 1 << ": ";
+
+//                 cin >> books[r][c];
+
+//                 if (books[r][c] <= 0)
+//                     cout << "Code must be positive!\n";
+
+//             } while (books[r][c] <= 0);
+//         }
+//     }
+
+//     cout << "\nEnter code to search: ";
+//     cin >> target;
+
+//     // Search book code
+//     for (int r = 0; r < 3; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             if (books[r][c] == target)
+//             {
+//                 cout << "Book found at Shelf " << r + 1;
+//                 cout << ", Position " << c + 1 << endl;
+
+//                 count++;
+//             }
+//         }
+//     }
+
+//     if (count == 0)
+//     {
+//         cout << "Book not found";
+//     }
+//     else
+//     {
+//         cout << "Total matches: " << count;
+//     }
+
+//     return 0;
+// }
+
 int main()
 {
-    int books[3][4];
-    int target;
-    int count = 0;
+    int readings[2][4];
 
-    // Input book codes
-    for (int r = 0; r < 3; r++)
+    // Input temperatures
+    for (int r = 0; r < 2; r++)
     {
         for (int c = 0; c < 4; c++)
         {
-            do
-            {
-                cout << "Enter book code for Shelf "
-                     << r + 1 << ", Position " << c + 1 << ": ";
+            cout << "Enter temperature for Station "
+                 << r + 1 << ", Time Slot " << c + 1 << ": ";
 
-                cin >> books[r][c];
-
-                if (books[r][c] <= 0)
-                    cout << "Code must be positive!\n";
-
-            } while (books[r][c] <= 0);
+            cin >> readings[r][c];
         }
     }
 
-    cout << "\nEnter code to search: ";
-    cin >> target;
+    // Initialize minimum and maximum
+    int minimum = readings[0][0];
+    int maximum = readings[0][0];
 
-    // Search book code
-    for (int r = 0; r < 3; r++)
+    int minRow = 0, minCol = 0;
+    int maxRow = 0, maxCol = 0;
+
+    // Find minimum and maximum
+    for (int r = 0; r < 2; r++)
     {
         for (int c = 0; c < 4; c++)
         {
-            if (books[r][c] == target)
+            if (readings[r][c] < minimum)
             {
-                cout << "Book found at Shelf " << r + 1;
-                cout << ", Position " << c + 1 << endl;
+                minimum = readings[r][c];
 
-                count++;
+                minRow = r;
+                minCol = c;
+            }
+
+            if (readings[r][c] > maximum)
+            {
+                maximum = readings[r][c];
+
+                maxRow = r;
+                maxCol = c;
             }
         }
     }
 
-    if (count == 0)
-    {
-        cout << "Book not found";
-    }
-    else
-    {
-        cout << "Total matches: " << count;
-    }
+    cout << "\nMinimum Temperature: " << minimum;
+    cout << "\nStation: " << minRow + 1;
+    cout << "\nTime Slot: " << minCol + 1;
+
+    cout << "\n\nMaximum Temperature: " << maximum;
+    cout << "\nStation: " << maxRow + 1;
+    cout << "\nTime Slot: " << maxCol + 1;
 
     return 0;
 }
