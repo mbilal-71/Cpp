@@ -2491,59 +2491,141 @@ using namespace std;
 //     return 0;
 // }
 
+// int main()
+// {
+//     int readings[2][4];
+
+//     // Input temperatures
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             cout << "Enter temperature for Station "
+//                  << r + 1 << ", Time Slot " << c + 1 << ": ";
+
+//             cin >> readings[r][c];
+//         }
+//     }
+
+//     // Initialize minimum and maximum
+//     int minimum = readings[0][0];
+//     int maximum = readings[0][0];
+
+//     int minRow = 0, minCol = 0;
+//     int maxRow = 0, maxCol = 0;
+
+//     // Find minimum and maximum
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             if (readings[r][c] < minimum)
+//             {
+//                 minimum = readings[r][c];
+
+//                 minRow = r;
+//                 minCol = c;
+//             }
+
+//             if (readings[r][c] > maximum)
+//             {
+//                 maximum = readings[r][c];
+
+//                 maxRow = r;
+//                 maxCol = c;
+//             }
+//         }
+//     }
+
+//     cout << "\nMinimum Temperature: " << minimum;
+//     cout << "\nStation: " << minRow + 1;
+//     cout << "\nTime Slot: " << minCol + 1;
+
+//     cout << "\n\nMaximum Temperature: " << maximum;
+//     cout << "\nStation: " << maxRow + 1;
+//     cout << "\nTime Slot: " << maxCol + 1;
+
+//     return 0;
+// }
+
+
 int main()
 {
-    int readings[2][4];
+    int seats[4][5];
 
-    // Input temperatures
-    for (int r = 0; r < 2; r++)
+    // Input seating arrangement
+    for (int r = 0; r < 4; r++)
     {
-        for (int c = 0; c < 4; c++)
+        for (int c = 0; c < 5; c++)
         {
-            cout << "Enter temperature for Station "
-                 << r + 1 << ", Time Slot " << c + 1 << ": ";
+            do
+            {
+                cout << "Enter Row " << r + 1
+                     << ", Seat " << c + 1 << " (0 or 1): ";
 
-            cin >> readings[r][c];
+                cin >> seats[r][c];
+
+                if (seats[r][c] != 0 && seats[r][c] != 1)
+                    cout << "Only 0 or 1 allowed!\n";
+
+            } while (seats[r][c] != 0 && seats[r][c] != 1);
         }
     }
 
-    // Initialize minimum and maximum
-    int minimum = readings[0][0];
-    int maximum = readings[0][0];
+    // Display seating grid
+    cout << "\nSeating Grid:\n";
 
-    int minRow = 0, minCol = 0;
-    int maxRow = 0, maxCol = 0;
-
-    // Find minimum and maximum
-    for (int r = 0; r < 2; r++)
+    for (int r = 0; r < 4; r++)
     {
-        for (int c = 0; c < 4; c++)
+        for (int c = 0; c < 5; c++)
         {
-            if (readings[r][c] < minimum)
+            cout << seats[r][c] << "\t";
+        }
+        cout << endl;
+    }
+
+    int roomEmpty = 0;
+    int maxEmpty = -1;
+    int bestRow = 0;
+
+    // Count empty seats
+    for (int r = 0; r < 4; r++)
+    {
+        int rowEmpty = 0;
+
+        for (int c = 0; c < 5; c++)
+        {
+            if (seats[r][c] == 0)
             {
-                minimum = readings[r][c];
-
-                minRow = r;
-                minCol = c;
+                rowEmpty++;
             }
+        }
 
-            if (readings[r][c] > maximum)
-            {
-                maximum = readings[r][c];
+        cout << "\nEmpty seats in Row "
+             << r + 1 << ": " << rowEmpty;
 
-                maxRow = r;
-                maxCol = c;
-            }
+        roomEmpty += rowEmpty;
+
+        if (rowEmpty > maxEmpty)
+        {
+            maxEmpty = rowEmpty;
+            bestRow = r;
         }
     }
 
-    cout << "\nMinimum Temperature: " << minimum;
-    cout << "\nStation: " << minRow + 1;
-    cout << "\nTime Slot: " << minCol + 1;
+    cout << "\n\nTotal Empty Seats: " << roomEmpty;
 
-    cout << "\n\nMaximum Temperature: " << maximum;
-    cout << "\nStation: " << maxRow + 1;
-    cout << "\nTime Slot: " << maxCol + 1;
+    if (roomEmpty == 0)
+    {
+        cout << "\nHouse full";
+    }
+    else
+    {
+        cout << "\nRow with most empty seats: "
+             << bestRow + 1;
+    }
 
     return 0;
 }
+
+
