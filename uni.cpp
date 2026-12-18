@@ -2356,83 +2356,137 @@ using namespace std;
 // }
 
 
+// int main()
+// {
+//     int sales[3][4];
+
+//     // Input sales
+//     for (int r = 0; r < 3; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             do
+//             {
+//                 cout << "Enter Item " << r + 1
+//                      << ", Day " << c + 1 << ": ";
+
+//                 cin >> sales[r][c];
+
+//                 if (sales[r][c] < 0)
+//                     cout << "Enter non-negative quantity!\n";
+
+//             } while (sales[r][c] < 0);
+//         }
+//     }
+
+//     // Display grid
+//     cout << "\nSales Grid:\n";
+
+//     for (int r = 0; r < 3; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             cout << sales[r][c] << "\t";
+//         }
+//         cout << endl;
+//     }
+
+//     int grandTotal1 = 0;
+
+//     // Total of each item
+//     cout << "\nItem Totals:\n";
+
+//     for (int r = 0; r < 3; r++)
+//     {
+//         int total = 0;
+
+//         for (int c = 0; c < 4; c++)
+//         {
+//             total += sales[r][c];
+//         }
+
+//         cout << "Item " << r + 1 << ": " << total << endl;
+
+//         grandTotal1 += total;
+//     }
+
+//     // Total of each day
+//     int grandTotal2 = 0;
+
+//     cout << "\nDay Totals:\n";
+
+//     for (int c = 0; c < 4; c++)
+//     {
+//         int total = 0;
+
+//         for (int r = 0; r < 3; r++)
+//         {
+//             total += sales[r][c];
+//         }
+
+//         cout << "Day " << c + 1 << ": " << total << endl;
+
+//         grandTotal2 += total;
+//     }
+
+//     cout << "\nGrand Total (Items): " << grandTotal1;
+//     cout << "\nGrand Total (Days): " << grandTotal2;
+
+//     return 0;
+// }
+
+
 int main()
 {
-    int sales[3][4];
+    int books[3][4];
+    int target;
+    int count = 0;
 
-    // Input sales
+    // Input book codes
     for (int r = 0; r < 3; r++)
     {
         for (int c = 0; c < 4; c++)
         {
             do
             {
-                cout << "Enter Item " << r + 1
-                     << ", Day " << c + 1 << ": ";
+                cout << "Enter book code for Shelf "
+                     << r + 1 << ", Position " << c + 1 << ": ";
 
-                cin >> sales[r][c];
+                cin >> books[r][c];
 
-                if (sales[r][c] < 0)
-                    cout << "Enter non-negative quantity!\n";
+                if (books[r][c] <= 0)
+                    cout << "Code must be positive!\n";
 
-            } while (sales[r][c] < 0);
+            } while (books[r][c] <= 0);
         }
     }
 
-    // Display grid
-    cout << "\nSales Grid:\n";
+    cout << "\nEnter code to search: ";
+    cin >> target;
 
+    // Search book code
     for (int r = 0; r < 3; r++)
     {
         for (int c = 0; c < 4; c++)
         {
-            cout << sales[r][c] << "\t";
+            if (books[r][c] == target)
+            {
+                cout << "Book found at Shelf " << r + 1;
+                cout << ", Position " << c + 1 << endl;
+
+                count++;
+            }
         }
-        cout << endl;
     }
 
-    int grandTotal1 = 0;
-
-    // Total of each item
-    cout << "\nItem Totals:\n";
-
-    for (int r = 0; r < 3; r++)
+    if (count == 0)
     {
-        int total = 0;
-
-        for (int c = 0; c < 4; c++)
-        {
-            total += sales[r][c];
-        }
-
-        cout << "Item " << r + 1 << ": " << total << endl;
-
-        grandTotal1 += total;
+        cout << "Book not found";
     }
-
-    // Total of each day
-    int grandTotal2 = 0;
-
-    cout << "\nDay Totals:\n";
-
-    for (int c = 0; c < 4; c++)
+    else
     {
-        int total = 0;
-
-        for (int r = 0; r < 3; r++)
-        {
-            total += sales[r][c];
-        }
-
-        cout << "Day " << c + 1 << ": " << total << endl;
-
-        grandTotal2 += total;
+        cout << "Total matches: " << count;
     }
-
-    cout << "\nGrand Total (Items): " << grandTotal1;
-    cout << "\nGrand Total (Days): " << grandTotal2;
 
     return 0;
 }
-
-
