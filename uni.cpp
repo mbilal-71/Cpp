@@ -3018,15 +3018,34 @@ using namespace std;
 //     return 0;
 // }
 
+// int main() {
+//     int a = 10;
+//     int *p = &a;
+
+//     cout << "Value of a = " << a << endl;
+//     cout << "Address of a = " << &a << endl;
+//     cout << "Value of p = " << p << endl;
+//     cout << "Value through pointer = " << *p << endl;
+//     cout << "Address of pointer = " << &p << endl;
+
+//     return 0;
+// }
+
+
 int main() {
     int a = 10;
     int *p = &a;
+    int **pp = &p;
 
-    cout << "Value of a = " << a << endl;
-    cout << "Address of a = " << &a << endl;
-    cout << "Value of p = " << p << endl;
-    cout << "Value through pointer = " << *p << endl;
-    cout << "Address of pointer = " << &p << endl;
+    cout << "a = " << a << endl;
+    cout << "&a = " << &a << endl;
+    cout << "p = " << p << endl;
+    cout << "*p = " << *p << endl;
+    cout << "&p = " << &p << endl;
+    cout << "pp = " << pp << endl;
+    cout << "*pp = " << *pp << endl;
+    cout << "**pp = " << **pp << endl;
+    cout << "&pp = " << &pp << endl;
 
     return 0;
 }
