@@ -2549,83 +2549,484 @@ using namespace std;
 // }
 
 
-int main()
-{
-    int seats[4][5];
+// int main()
+// {
+//     int seats[4][5];
 
-    // Input seating arrangement
-    for (int r = 0; r < 4; r++)
-    {
-        for (int c = 0; c < 5; c++)
-        {
-            do
-            {
-                cout << "Enter Row " << r + 1
-                     << ", Seat " << c + 1 << " (0 or 1): ";
+//     // Input seating arrangement
+//     for (int r = 0; r < 4; r++)
+//     {
+//         for (int c = 0; c < 5; c++)
+//         {
+//             do
+//             {
+//                 cout << "Enter Row " << r + 1
+//                      << ", Seat " << c + 1 << " (0 or 1): ";
 
-                cin >> seats[r][c];
+//                 cin >> seats[r][c];
 
-                if (seats[r][c] != 0 && seats[r][c] != 1)
-                    cout << "Only 0 or 1 allowed!\n";
+//                 if (seats[r][c] != 0 && seats[r][c] != 1)
+//                     cout << "Only 0 or 1 allowed!\n";
 
-            } while (seats[r][c] != 0 && seats[r][c] != 1);
-        }
-    }
+//             } while (seats[r][c] != 0 && seats[r][c] != 1);
+//         }
+//     }
 
-    // Display seating grid
-    cout << "\nSeating Grid:\n";
+//     // Display seating grid
+//     cout << "\nSeating Grid:\n";
 
-    for (int r = 0; r < 4; r++)
-    {
-        for (int c = 0; c < 5; c++)
-        {
-            cout << seats[r][c] << "\t";
-        }
-        cout << endl;
-    }
+//     for (int r = 0; r < 4; r++)
+//     {
+//         for (int c = 0; c < 5; c++)
+//         {
+//             cout << seats[r][c] << "\t";
+//         }
+//         cout << endl;
+//     }
 
-    int roomEmpty = 0;
-    int maxEmpty = -1;
-    int bestRow = 0;
+//     int roomEmpty = 0;
+//     int maxEmpty = -1;
+//     int bestRow = 0;
 
-    // Count empty seats
-    for (int r = 0; r < 4; r++)
-    {
-        int rowEmpty = 0;
+//     // Count empty seats
+//     for (int r = 0; r < 4; r++)
+//     {
+//         int rowEmpty = 0;
 
-        for (int c = 0; c < 5; c++)
-        {
-            if (seats[r][c] == 0)
-            {
-                rowEmpty++;
-            }
-        }
+//         for (int c = 0; c < 5; c++)
+//         {
+//             if (seats[r][c] == 0)
+//             {
+//                 rowEmpty++;
+//             }
+//         }
 
-        cout << "\nEmpty seats in Row "
-             << r + 1 << ": " << rowEmpty;
+//         cout << "\nEmpty seats in Row "
+//              << r + 1 << ": " << rowEmpty;
 
-        roomEmpty += rowEmpty;
+//         roomEmpty += rowEmpty;
 
-        if (rowEmpty > maxEmpty)
-        {
-            maxEmpty = rowEmpty;
-            bestRow = r;
-        }
-    }
+//         if (rowEmpty > maxEmpty)
+//         {
+//             maxEmpty = rowEmpty;
+//             bestRow = r;
+//         }
+//     }
 
-    cout << "\n\nTotal Empty Seats: " << roomEmpty;
+//     cout << "\n\nTotal Empty Seats: " << roomEmpty;
 
-    if (roomEmpty == 0)
-    {
-        cout << "\nHouse full";
-    }
-    else
-    {
-        cout << "\nRow with most empty seats: "
-             << bestRow + 1;
-    }
+//     if (roomEmpty == 0)
+//     {
+//         cout << "\nHouse full";
+//     }
+//     else
+//     {
+//         cout << "\nRow with most empty seats: "
+//              << bestRow + 1;
+//     }
+
+//     return 0;
+// }
+
+
+// int main()
+// {
+//     int societyA[2][3];
+//     int societyB[2][3];
+//     int combined[2][3];
+
+//     // Input Society A
+//     cout << "Enter donations for Society A:\n";
+
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 3; c++)
+//         {
+//             do
+//             {
+//                 cout << "Collection Point " << r + 1
+//                      << ", Day " << c + 1 << ": ";
+
+//                 cin >> societyA[r][c];
+
+//                 if (societyA[r][c] < 0)
+//                     cout << "Enter non-negative value!\n";
+
+//             } while (societyA[r][c] < 0);
+//         }
+//     }
+
+//     // Input Society B
+//     cout << "\nEnter donations for Society B:\n";
+
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 3; c++)
+//         {
+//             do
+//             {
+//                 cout << "Collection Point " << r + 1
+//                      << ", Day " << c + 1 << ": ";
+
+//                 cin >> societyB[r][c];
+
+//                 if (societyB[r][c] < 0)
+//                     cout << "Enter non-negative value!\n";
+
+//             } while (societyB[r][c] < 0);
+//         }
+//     }
+
+//     int totalA = 0;
+//     int totalB = 0;
+//     int totalCombined = 0;
+
+//     // Add corresponding elements
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 3; c++)
+//         {
+//             combined[r][c] =
+//                 societyA[r][c] + societyB[r][c];
+
+//             totalA += societyA[r][c];
+//             totalB += societyB[r][c];
+
+//             totalCombined += combined[r][c];
+//         }
+//     }
+
+//     // Display Society A
+//     cout << "\nSociety A:\n";
+
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 3; c++)
+//             cout << societyA[r][c] << "\t";
+
+//         cout << endl;
+//     }
+
+//     // Display Society B
+//     cout << "\nSociety B:\n";
+
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 3; c++)
+//             cout << societyB[r][c] << "\t";
+
+//         cout << endl;
+//     }
+
+//     // Display combined array
+//     cout << "\nCombined Donations:\n";
+
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 3; c++)
+//             cout << combined[r][c] << "\t";
+
+//         cout << endl;
+//     }
+
+//     cout << "\nSociety A Total: " << totalA;
+//     cout << "\nSociety B Total: " << totalB;
+//     cout << "\nCombined Total: " << totalCombined;
+
+//     cout << "\nA + B: " << totalA + totalB;
+
+//     return 0;
+// }
+
+// int main()
+// {
+//     int original[2][3];
+//     int result[3][2];
+
+//     // Input original array
+//     cout << "Enter session codes:\n";
+
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 3; c++)
+//         {
+//             cout << "Group " << r + 1
+//                  << ", Day " << c + 1 << ": ";
+
+//             cin >> original[r][c];
+//         }
+//     }
+
+//     // Transpose array
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 3; c++)
+//         {
+//             result[c][r] = original[r][c];
+//         }
+//     }
+
+//     // Display original array
+//     cout << "\nOriginal Array (2x3):\n";
+
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 3; c++)
+//         {
+//             cout << original[r][c] << "\t";
+//         }
+//         cout << endl;
+//     }
+
+//     // Display transposed array
+//     cout << "\nTransposed Array (3x2):\n";
+
+//     for (int r = 0; r < 3; r++)
+//     {
+//         for (int c = 0; c < 2; c++)
+//         {
+//             cout << result[r][c] << "\t";
+//         }
+//         cout << endl;
+//     }
+
+//     return 0;
+// }
+
+// int main()
+// {
+//     int energy[3][4];
+//     int threshold;
+
+//     // Input energy readings
+//     for (int r = 0; r < 3; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             do
+//             {
+//                 cout << "Enter Lab " << r + 1
+//                      << ", Day " << c + 1 << ": ";
+
+//                 cin >> energy[r][c];
+
+//                 if (energy[r][c] < 0)
+//                     cout << "Enter non-negative value!\n";
+
+//             } while (energy[r][c] < 0);
+//         }
+//     }
+
+//     // Input threshold
+//     do
+//     {
+//         cout << "\nEnter threshold: ";
+//         cin >> threshold;
+
+//         if (threshold < 0)
+//             cout << "Threshold must be non-negative!\n";
+
+//     } while (threshold < 0);
+
+//     int count = 0;
+
+//     // Find readings above threshold
+//     cout << "\nReadings Above Threshold:\n";
+
+//     for (int r = 0; r < 3; r++)
+//     {
+//         for (int c = 0; c < 4; c++)
+//         {
+//             if (energy[r][c] > threshold)
+//             {
+//                 cout << "Lab " << r + 1
+//                      << ", Day " << c + 1
+//                      << ": " << energy[r][c] << endl;
+
+//                 count++;
+//             }
+//         }
+//     }
+
+//     if (count == 0)
+//     {
+//         cout << "No reading above threshold";
+//     }
+
+//     cout << "\nTotal Flagged Cells: " << count;
+
+//     // Calculate lab averages
+//     cout << "\n\nLab Averages:\n";
+
+//     for (int r = 0; r < 3; r++)
+//     {
+//         int total = 0;
+
+//         for (int c = 0; c < 4; c++)
+//         {
+//             total += energy[r][c];
+//         }
+
+//         double average = total / 4.0;
+
+//         cout << "Lab " << r + 1
+//              << ": " << average << endl;
+//     }
+
+//     return 0;
+// }
+
+
+// int main ()
+// {
+//     int quiz[2][3] = {
+//         {10, 20, 30},
+//         {40, 50, 60}
+//     };
+
+//     int total = 0;
+
+//     // Faulty program
+//     cout << "Faulty Program:\n";
+
+//     for (int r = 0; r < 2; r++)
+//     {
+//         total = 0;  // Error: resetting total every row
+
+//         cout << "\nStart of Row " << r + 1
+//              << ": " << total;
+
+//         for (int c = 0; c < 3; c++)
+//         {
+//             total += quiz[r][c];
+//         }
+
+//         cout << "\nEnd of Row " << r + 1
+//              << ": " << total << endl;
+//     }
+
+//     cout << "\nFaulty Grand Total: " << total;
+
+//     // Correct program
+//     total = 0;
+
+//     for (int r = 0; r < 2; r++)
+//     {
+//         for (int c = 0; c < 3; c++)
+//         {
+//             total += quiz[r][c];
+//         }
+//     }
+
+//     cout << "\n\nCorrect Grand Total: " << total;
+
+//     double average = total / 6.0;
+
+//     cout << "\nCorrect Average: " << average;
+
+//     return 0;
+// }
+
+
+// int main ()
+// {
+//     int work [4][3];
+
+//     int groupTotals[4] = {0};
+//     int weekTotals[3] = {0};
+
+//     // Input task counts
+//     cout << "Enter completed task counts:\n";
+
+//     for (int r = 0; r < 4; r++)
+//     {
+//         for (int c = 0; c < 3; c++)
+//         {
+//             do
+//             {
+//                 cout << "Group " << r + 1
+//                      << ", Week " << c + 1 << ": ";
+
+//                 cin >> work[r][c];
+
+//                 if (work[r][c] < 0)
+//                     cout << "Enter non-negative count!\n";
+
+//             } while (work[r][c] < 0);
+
+//             groupTotals[r] += work[r][c];
+
+//             weekTotals[c] += work[r][c];
+//         }
+//     }
+
+//     // Display original grid
+//     cout << "\nWork Grid:\n";
+
+//     for (int r = 0; r < 4; r++)
+//     {
+//         for (int c = 0; c < 3; c++)
+//         {
+//             cout << work[r][c] << "\t";
+//         }
+
+//         cout << endl;
+//     }
+
+//     // Display group totals
+//     cout << "\nGroup Totals:\n";
+
+//     int highest = groupTotals[0];
+//     int bestGroup = 0;
+
+//     int count = 0;
+
+//     for (int r = 0; r < 4; r++)
+//     {
+//         cout << "Group " << r + 1
+//              << ": " << groupTotals[r] << endl;
+
+//         // Find highest total
+//         if (groupTotals[r] > highest)
+//         {
+//             highest = groupTotals[r];
+//             bestGroup = r;
+//         }
+
+//         // Count groups with at least 12 tasks
+//         if (groupTotals[r] >= 12)
+//         {
+//             count++;
+//         }
+//     }
+
+//     // Display weekly totals
+//     cout << "\nWeek Totals:\n";
+
+//     for (int c = 0; c < 3; c++)
+//     {
+//         cout << "Week " << c + 1
+//              << ": " << weekTotals[c] << endl;
+//     }
+
+//     cout << "\nHighest Group: Group " << bestGroup + 1;
+
+//     cout << "\nHighest Tasks: " << highest;
+
+//     cout << "\nGroups with at least 12 tasks: " << count;
+
+//     return 0;
+// }
+
+int main() {
+    int a = 10;
+    int *p = &a;
+
+    cout << "Value of a = " << a << endl;
+    cout << "Address of a = " << &a << endl;
+    cout << "Value of p = " << p << endl;
+    cout << "Value through pointer = " << *p << endl;
+    cout << "Address of pointer = " << &p << endl;
 
     return 0;
 }
-
-
