@@ -3035,17 +3035,18 @@ using namespace std;
 int main() {
     int a = 10;
     int *p = &a;
-    int **pp = &p;
+    // int **pp = &p;
 
-    cout << "a = " << a << endl;
-    cout << "&a = " << &a << endl;
-    cout << "p = " << p << endl;
+    // cout << "a = " << a << endl;
+    // cout << "&a = " << &a << endl;
+    // cout << "p = " << p << endl;
+    // cout << "*p = " << *p << endl;
+    // cout << "&p = " << &p << endl;
+    // cout << "pp = " << pp << endl;
+    // cout << "*pp = " << *pp << endl;
+    // cout << "**pp = " << **pp << endl;
+    // cout << "&pp = " << &pp << endl;
     cout << "*p = " << *p << endl;
-    cout << "&p = " << &p << endl;
-    cout << "pp = " << pp << endl;
-    cout << "*pp = " << *pp << endl;
-    cout << "**pp = " << **pp << endl;
-    cout << "&pp = " << &pp << endl;
 
     return 0;
 }
