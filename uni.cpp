@@ -3047,6 +3047,7 @@ int main() {
     // cout << "**pp = " << **pp << endl;
     // cout << "&pp = " << &pp << endl;
     cout << "*p = " << *p << endl;
+    cout << "**p = " << **p << endl;
 
     return 0;
 }
