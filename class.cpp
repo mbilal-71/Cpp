@@ -721,22 +721,22 @@ Ye process tab tak repeat hoga jab tak outer loop ki condition false nahi ho jat
 
 // Fibonacci Sequence:
 
-// int fib(int n){
-//     if (n<2){
-//         return 1;
-//     }
-//   return fib(n-1) + fib(n-2);
-// }
+int fib(int n){
+    if (n<2){
+        return 1;
+    }
+  return fib(n-1) + fib(n-2);
+}
 
-// int main(){
+int main(){
     
-// int num;
-// cout << "Enter a number" << endl;
-// cin >> num;
-// cout << "The term in fibonacci sequence at index " <<num << " is: " << fib(num);
+int num;
+cout << "Enter a number" << endl;
+cin >> num;
+cout << "The term in fibonacci sequence at index " <<num << " is: " << fib(num);
 
-//     return 0;
-// }
+    return 0;
+}
 
 //fib(5)= fib(4) + fib(3) ==> 5+3 = 8
 //fib(4)= fib(3) + fib(2) ==> 3+2 = 5
@@ -745,7 +745,7 @@ Ye process tab tak repeat hoga jab tak outer loop ki condition false nahi ho jat
 //fib(1) = 1
 //fib(0) = 1
 
-// 25. [Function Overloading]:
+// 25. [Function Overloading....]:
 // c++ will analyze params and run function according to arguments
 
 // int sum(int a,int b){
