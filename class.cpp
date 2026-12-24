@@ -758,6 +758,7 @@ int main() {
 
     cout << "The term in fibonacci sequence at index "
          << num << " is: " << fib(num);
+         << num << " is: " << fib(num);
 
     return 0;
 }
