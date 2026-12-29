@@ -738,30 +738,30 @@ Ye process tab tak repeat hoga jab tak outer loop ki condition false nahi ho jat
 //     return 0;
 // }
 
-int fib(int n) {
-    if (n == 0) {
-        return 0;
-    }
+// int fib(int n) {
+//     if (n == 0) {
+//         return 0;
+//     }
 
-    if (n == 1) {
-        return 1;
-    }
+//     if (n == 1) {
+//         return 1;
+//     }
 
-    return fib(n - 1) + fib(n - 2);
-}
+//     return fib(n - 1) + fib(n - 2);
+// }
 
-int main() {
-    int num;
+// int main() {
+//     int num;
 
-    cout << "Enter a number: ";
-    cin >> num;
+//     cout << "Enter a number: ";
+//     cin >> num;
 
-    cout << "The term in fibonacci sequence at index "
-         << num << " is: " << fib(num);
+//     cout << "The term in fibonacci sequence at index "
+//          << num << " is: " << fib(num);
 
 
-    return 0;
-}
+//     return 0;
+// }
 
 //fib(5)= fib(4) + fib(3) ==> 5+3 = 8
 //fib(4)= fib(3) + fib(2) ==> 3+2 = 5

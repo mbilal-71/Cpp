@@ -3032,23 +3032,34 @@ using namespace std;
 // }
 
 
+// int main() {
+//     int a = 10;
+//     int *p = &a;
+//     // int **pp = &p;
+
+//     // cout << "a = " << a << endl;
+//     // cout << "&a = " << &a << endl;
+//     // cout << "p = " << p << endl;
+//     // cout << "*p = " << *p << endl;
+//     // cout << "&p = " << &p << endl;
+//     // cout << "pp = " << pp << endl;
+//     // cout << "*pp = " << *pp << endl;
+//     // cout << "**pp = " << **pp << endl;
+//     // cout << "&pp = " << &pp << endl;
+//     cout << "*p = " << *p << endl;
+//     cout << "**p = " << **p << endl;
+//     cout << "**p = " << **p << endl;
+
+//     return 0;
+// }
+
 int main() {
-    int a = 10;
-    int *p = &a;
-    // int **pp = &p;
-
-    // cout << "a = " << a << endl;
-    // cout << "&a = " << &a << endl;
-    // cout << "p = " << p << endl;
-    // cout << "*p = " << *p << endl;
-    // cout << "&p = " << &p << endl;
-    // cout << "pp = " << pp << endl;
-    // cout << "*pp = " << *pp << endl;
-    // cout << "**pp = " << **pp << endl;
-    // cout << "&pp = " << &pp << endl;
-    cout << "*p = " << *p << endl;
-    cout << "**p = " << **p << endl;
-    cout << "**p = " << **p << endl;
-
+    int seats[2][3] = {{1, 2, 3}, {4, 5, 6}};
+    for (int r = 0; r < 2; r++) {
+        for (int c = 0; c < 3; c++) {
+            cout << seats[r][c] << " ";
+        }
+        cout << "\n";
+    }
     return 0;
 }
