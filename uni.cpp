@@ -3064,13 +3064,53 @@ using namespace std;
 //     return 0;
 // }
 
+// int main() {
+//     int seats[2][3] = {{1, 2, 3}, {4, 5, 6}};
+//     for (int r = 0; r < 2; r++) {
+//         for (int c = 0; c < 3; c++) {
+//             cout << seats[r][c] << " ";
+//         }
+//         cout << "\n";
+//     }
+//     return 0;
+// }
+
+// int main() {
+//     int values[2][3];
+//     int total = 0;
+//     cout << "Enter 6 integers:\n";
+//     for (int r = 0; r < 2; r++) {
+//         for (int c = 0; c < 3; c++) {
+//             cin >> values[r][c];
+//         }
+//     }
+//     cout << "Grid:\n";
+//     for (int r = 0; r < 2; r++) {
+//         for (int c = 0; c < 3; c++) {
+//             cout << values[r][c] << " ";
+//             total += values[r][c];
+//         }
+//         cout << "\n";
+//     }
+//     cout << "Total: " << total << "\n";
+//     return 0;
+// }
+
 int main() {
-    int seats[2][3] = {{1, 2, 3}, {4, 5, 6}};
+    int marks[2][3] = {{60, 70, 80}, {50, 65, 90}};
     for (int r = 0; r < 2; r++) {
+        int rowTotal = 0;
         for (int c = 0; c < 3; c++) {
-            cout << seats[r][c] << " ";
+            rowTotal += marks[r][c];
         }
-        cout << "\n";
+        cout << "Student " << r + 1 << ": " << rowTotal << "\n";
+    }
+    for (int c = 0; c < 3; c++) {
+        int columnTotal = 0;
+        for (int r = 0; r < 2; r++) {
+            columnTotal += marks[r][c];
+        }
+        cout << "Subject " << c + 1 << ": " << columnTotal << "\n";
     }
     return 0;
 }
