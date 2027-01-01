@@ -3096,21 +3096,100 @@ using namespace std;
 //     return 0;
 // }
 
-int main() {
-    int marks[2][3] = {{60, 70, 80}, {50, 65, 90}};
-    for (int r = 0; r < 2; r++) {
-        int rowTotal = 0;
-        for (int c = 0; c < 3; c++) {
-            rowTotal += marks[r][c];
-        }
-        cout << "Student " << r + 1 << ": " << rowTotal << "\n";
+// int main() {
+//     int marks[2][3] = {{60, 70, 80}, {50, 65, 90}};
+//     for (int r = 0; r < 2; r++) {
+//         int rowTotal = 0;
+//         for (int c = 0; c < 3; c++) {
+//             rowTotal += marks[r][c];
+//         }
+//         cout << "Student " << r + 1 << ": " << rowTotal << "\n";
+//     }
+//     for (int c = 0; c < 3; c++) {
+//         int columnTotal = 0;
+//         for (int r = 0; r < 2; r++) {
+//             columnTotal += marks[r][c];
+//         }
+//         cout << "Subject " << c + 1 << ": " << columnTotal << "\n";
+//     }
+//     return 0;
+// }
+
+// int main() {
+//     int original[2][3] = {{1, 2, 3}, {4, 5, 6}};
+//     int transposed[3][2];
+//     for (int r = 0; r < 2; r++) {
+//         for (int c = 0; c < 3; c++) {
+//             transposed[c][r] = original[r][c];
+//         }
+//     }
+//     cout << "Transpose:\n";
+//     for (int r = 0; r < 3; r++) {
+//         for (int c = 0; c < 2; c++) {
+//             cout << transposed[r][c] << " ";
+//         }
+//         cout << "\n";
+//     }
+//     return 0;
+// }
+
+// int main() {
+
+//     int arr[3][3] = {
+//         {1, 2, 3},
+//         {4, 5, 6},
+//         {7, 8, 9}
+//     };
+
+//     int primarySum = 0;
+//     int secondarySum = 0;
+
+//     for (int i = 0; i < 3; i++) {
+
+//         primarySum += arr[i][i];
+
+//         secondarySum += arr[i][2-i];
+
+//     }
+
+//     cout << "Primary Diagonal Sum: "
+//          << primarySum << endl;
+
+//     cout << "Secondary Diagonal Sum: "
+//          << secondarySum << endl;
+
+//     return 0;
+// }
+
+
+struct Badge
+{
+    int number;
+    char team;
+
+    void printBadge()
+    {
+        cout << "Registration Number: " << number << endl;
+        cout << "Team: " << team << endl;
     }
-    for (int c = 0; c < 3; c++) {
-        int columnTotal = 0;
-        for (int r = 0; r < 2; r++) {
-            columnTotal += marks[r][c];
-        }
-        cout << "Subject " << c + 1 << ": " << columnTotal << "\n";
-    }
+};
+
+int main()
+{
+    Badge b;
+
+    // First Badge
+    b.number = 42;
+    b.team = 'R';
+
+    b.printBadge();
+
+    cout << endl;
+
+    // Replacement Badge
+    b.team = 'B';
+
+    b.printBadge();
+
     return 0;
 }
