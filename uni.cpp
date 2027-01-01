@@ -3194,32 +3194,84 @@ using namespace std;
 //     return 0;
 // }
 
+// #include <iostream>
+// using namespace std;
+
+// struct Locker
+// {
+//     int playerId;
+//     int lockerNo;
+
+//     void readDetails()
+//     {
+//         cout << "Enter Player ID: ";
+//         cin >> playerId;
+
+//         cout << "Enter Locker Number: ";
+//         cin >> lockerNo;
+//     }
+// };
+
+// int main()
+// {
+//     Locker entry;
+
+//     entry.readDetails();
+
+//     cout << "\nPlayer ID: " << entry.playerId << endl;
+//     cout << "Locker Number: " << entry.lockerNo << endl;
+
+//     return 0;
+// }
+
+// #include <iostream>
+// using namespace std;
+
+// struct Donation
+// {
+//     int deskOne;
+//     int deskTwo;
+
+//     int totalBooks()
+//     {
+//         return deskOne + deskTwo;
+//     }
+// };
+
+// int main()
+// {
+//     Donation d;
+
+//     cout << "Enter books at desk one and desk two: ";
+//     cin >> d.deskOne >> d.deskTwo;
+
+//     cout << "Total books: " << d.totalBooks() << endl;
+
+//     return 0;
+// }
+
 #include <iostream>
 using namespace std;
 
-struct Locker
+struct JuiceOrder
 {
-    int playerId;
-    int lockerNo;
+    int cups;
+    double price;
 
-    void readDetails()
+    double bill()
     {
-        cout << "Enter Player ID: ";
-        cin >> playerId;
-
-        cout << "Enter Locker Number: ";
-        cin >> lockerNo;
+        return cups * price;
     }
 };
 
 int main()
 {
-    Locker entry;
+    JuiceOrder sale;
 
-    entry.readDetails();
+    cout << "Enter number of cups and price: ";
+    cin >> sale.cups >> sale.price;
 
-    cout << "\nPlayer ID: " << entry.playerId << endl;
-    cout << "Locker Number: " << entry.lockerNo << endl;
+    cout << "Total Bill: PKR " << sale.bill() << endl;
 
     return 0;
 }
