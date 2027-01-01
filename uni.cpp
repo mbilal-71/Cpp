@@ -3162,34 +3162,64 @@ using namespace std;
 // }
 
 
-struct Badge
-{
-    int number;
-    char team;
+// struct Badge
+// {
+//     int number;
+//     char team;
 
-    void printBadge()
+//     void printBadge()
+//     {
+//         cout << "Registration Number: " << number << endl;
+//         cout << "Team: " << team << endl;
+//     }
+// };
+
+// int main()
+// {
+//     Badge b;
+
+//     // First Badge
+//     b.number = 42;
+//     b.team = 'R';
+
+//     b.printBadge();
+
+//     cout << endl;
+
+//     // Replacement Badge
+//     b.team = 'B';
+
+//     b.printBadge();
+
+//     return 0;
+// }
+
+#include <iostream>
+using namespace std;
+
+struct Locker
+{
+    int playerId;
+    int lockerNo;
+
+    void readDetails()
     {
-        cout << "Registration Number: " << number << endl;
-        cout << "Team: " << team << endl;
+        cout << "Enter Player ID: ";
+        cin >> playerId;
+
+        cout << "Enter Locker Number: ";
+        cin >> lockerNo;
     }
 };
 
 int main()
 {
-    Badge b;
+    Locker entry;
 
-    // First Badge
-    b.number = 42;
-    b.team = 'R';
+    entry.readDetails();
 
-    b.printBadge();
-
-    cout << endl;
-
-    // Replacement Badge
-    b.team = 'B';
-
-    b.printBadge();
+    cout << "\nPlayer ID: " << entry.playerId << endl;
+    cout << "Locker Number: " << entry.lockerNo << endl;
 
     return 0;
 }
